@@ -1,0 +1,393 @@
+{
+  "certificate": "FMET_v47_InterWall_Continuum_Lyapunov_Audit_and_ZeroAxiom_Lean4",
+  "author": "Federico Maya (ORCID 0009-0002-3837-7543)",
+  "timestamp_utc": "2026-12-05T06:44:21Z",
+  "elapsed_sec": 52.0,
+  "epistemic_scope": {
+    "proved_in_lean_zero_axioms": "Theorems 22, 22b (SL(2,R) non-compactness obstruction), 23 (fixed-gauge plateau Lyapunov contraction), 24 (gauge-covariant Riccati trapping & negative FTLE), 25 (wall-to-wall hyperbolic cone contraction), 25b (universal MRSM/RQ54 perturbed-drive invariant tube & strict Lyapunov descent), 25c (MST compact U(1) Blaschke boundedness vs non-compact SL(2,R)), and 26 (rfl witnesses across [1.30, 1.90]).",
+    "certified_numerically": "Continuous inter-wall arb verification on (a_2, a_9) + sealed anchors on [1.30, 1.90] (21 prime walls, p <= 43) + exact inter-wall geometric contraction rho_geom <= 3.95e-5 << C_host = 17/18.",
+    "open_global_wall": "Unconditional proof of delta_W(a) < Gamma_geom(a) for all a -> infinity without RH remains open [OPEN]/[P]."
+  },
+  "numerical_interwall_audit": {
+    "elapsed_sec": 49.1,
+    "calibration_a080_lam_even": 1.6432079444630948e-17,
+    "calibration_a100_lam_even": 5.8012412668749605e-30,
+    "calibration_a108_lam_even_N92": 1.1378797300184254e-36,
+    "calibration_a108_rel_conv_N80_vs_N92": 0.03703427155773886,
+    "calibration_a108_dphi_conv_nats": 0.01818,
+    "dense_interwall_points": [
+      {
+        "a": 0.383065,
+        "wall_lo": 2,
+        "wall_hi": 3,
+        "lam_even": 0.0003612574596107411,
+        "phi_weil": 3.9629598346546655,
+        "phi_geom": 5.893894146819045,
+        "delta_phi": -1.9309343121643798,
+        "Gamma_geom": 23.535617058065217
+      },
+      {
+        "a": 0.44794,
+        "wall_lo": 2,
+        "wall_hi": 3,
+        "lam_even": 1.8072803809115957e-05,
+        "phi_weil": 5.460551150819148,
+        "phi_geom": 7.539623119188233,
+        "delta_phi": -2.0790719683690853,
+        "Gamma_geom": 27.281195923884734
+      },
+      {
+        "a": 0.512814,
+        "wall_lo": 2,
+        "wall_hi": 3,
+        "lam_even": 4.912549150586055e-07,
+        "phi_weil": 7.263151334302317,
+        "phi_geom": 9.44481280610192,
+        "delta_phi": -2.181661471799603,
+        "Gamma_geom": 31.545696218793253
+      },
+      {
+        "a": 0.575198,
+        "wall_lo": 3,
+        "wall_hi": 4,
+        "lam_even": 9.540954224328817e-09,
+        "phi_weil": 9.233836166486842,
+        "phi_geom": 11.554975582450297,
+        "delta_phi": -2.3211394159634544,
+        "Gamma_geom": 36.20270449524278
+      },
+      {
+        "a": 0.621227,
+        "wall_lo": 3,
+        "wall_hi": 4,
+        "lam_even": 3.5508518947916375e-10,
+        "phi_weil": 10.879331692438786,
+        "phi_geom": 13.308113745066528,
+        "delta_phi": -2.428782052627742,
+        "Gamma_geom": 40.03118474162123
+      },
+      {
+        "a": 0.667256,
+        "wall_lo": 3,
+        "wall_hi": 4,
+        "lam_even": 7.645815289892281e-12,
+        "phi_weil": 12.798431319344875,
+        "phi_geom": 15.245839597403823,
+        "delta_phi": -2.4474082780589477,
+        "Gamma_geom": 44.22884036744181
+      },
+      {
+        "a": 0.71323,
+        "wall_lo": 4,
+        "wall_hi": 5,
+        "lam_even": 1.3635686550664062e-13,
+        "phi_weil": 14.811750467401403,
+        "phi_geom": 17.383275651474047,
+        "delta_phi": -2.5715251840726445,
+        "Gamma_geom": 48.82553261855484
+      },
+      {
+        "a": 0.748933,
+        "wall_lo": 4,
+        "wall_hi": 5,
+        "lam_even": 4.120217266493918e-15,
+        "phi_weil": 16.561435249176885,
+        "phi_geom": 19.19480787762357,
+        "delta_phi": -2.6333726284466863,
+        "Gamma_geom": 52.6985178483258
+      },
+      {
+        "a": 0.784636,
+        "wall_lo": 4,
+        "wall_hi": 5,
+        "lam_even": 9.213957150250849e-17,
+        "phi_weil": 18.46161358245022,
+        "phi_geom": 21.14967371013476,
+        "delta_phi": -2.6880601276845404,
+        "Gamma_geom": 56.85817029082009
+      },
+      {
+        "a": 0.835001,
+        "wall_lo": 5,
+        "wall_hi": 7,
+        "lam_even": 2.3941457083628773e-19,
+        "phi_weil": 21.438045148812705,
+        "phi_geom": 24.171741539983728,
+        "delta_phi": -2.733696391171023,
+        "Gamma_geom": 63.25486389691734
+      },
+      {
+        "a": 0.888837,
+        "wall_lo": 5,
+        "wall_hi": 7,
+        "lam_even": 2.0364685397733308e-22,
+        "phi_weil": 24.97282742303299,
+        "phi_geom": 27.777710708290876,
+        "delta_phi": -2.804883285257887,
+        "Gamma_geom": 70.84365113854739
+      },
+      {
+        "a": 0.942673,
+        "wall_lo": 5,
+        "wall_hi": 7,
+        "lam_even": 7.797992515840519e-26,
+        "phi_weil": 28.90667304351948,
+        "phi_geom": 31.81503190427691,
+        "delta_phi": -2.9083588607574313,
+        "Gamma_geom": 79.29514243553523
+      },
+      {
+        "a": 0.984973,
+        "wall_lo": 7,
+        "wall_hi": 8,
+        "lam_even": 7.645252268945617e-29,
+        "phi_weil": 32.370441430045354,
+        "phi_geom": 35.32165678717182,
+        "delta_phi": -2.9512153571264648,
+        "Gamma_geom": 86.60449448774986
+      },
+      {
+        "a": 1.006338,
+        "wall_lo": 7,
+        "wall_hi": 8,
+        "lam_even": 1.9138633020425023e-30,
+        "phi_weil": 34.214214459690815,
+        "phi_geom": 37.213685397583134,
+        "delta_phi": -2.999470937892319,
+        "Gamma_geom": 90.53810686831196
+      },
+      {
+        "a": 1.027703,
+        "wall_lo": 7,
+        "wall_hi": 8,
+        "lam_even": 3.8356619585898223e-32,
+        "phi_weil": 36.16919047304191,
+        "phi_geom": 39.19157712974258,
+        "delta_phi": -3.022386656700675,
+        "Gamma_geom": 94.64344549237032
+      },
+      {
+        "a": 1.050321,
+        "wall_lo": 8,
+        "wall_hi": 9,
+        "lam_even": 6.1672494722442845e-34,
+        "phi_weil": 38.234320106917245,
+        "phi_geom": 41.38322552240393,
+        "delta_phi": -3.148905415486688,
+        "Gamma_geom": 99.18507036750998
+      },
+      {
+        "a": 1.069167,
+        "wall_lo": 8,
+        "wall_hi": 9,
+        "lam_even": 1.2592634549202737e-35,
+        "phi_weil": 40.179975632168436,
+        "phi_geom": 43.28932709658175,
+        "delta_phi": -3.109351464413315,
+        "Gamma_geom": 103.12919051580077
+      },
+      {
+        "a": 1.088012,
+        "wall_lo": 8,
+        "wall_hi": 9,
+        "lam_even": 2.2407491699620653e-37,
+        "phi_weil": 42.19441908997652,
+        "phi_geom": 45.271175240774475,
+        "delta_phi": -3.076756150797955,
+        "Gamma_geom": 107.22480380412136
+      }
+    ],
+    "interwall_stretches_low": [
+      {
+        "label": "(a_2, a_3)",
+        "wall_lo": 2,
+        "wall_hi": 3,
+        "a_lo": 0.346574,
+        "a_hi": 0.549306,
+        "a_mid": 0.44794,
+        "Gamma_mid": 27.2812,
+        "delta_phi_mid": -2.0791,
+        "delta_W_mean": 1.9324,
+        "ratio_abs_dW_over_Gamma": 0.07083,
+        "ftle_upper_bound_z1": -48.7,
+        "rho_geom": 1.44149782462435e-05
+      },
+      {
+        "label": "(a_3, a_4)",
+        "wall_lo": 3,
+        "wall_hi": 4,
+        "a_lo": 0.549306,
+        "a_hi": 0.693147,
+        "a_mid": 0.621227,
+        "Gamma_mid": 40.0312,
+        "delta_phi_mid": -2.4288,
+        "delta_W_mean": 1.3716,
+        "ratio_abs_dW_over_Gamma": 0.03426,
+        "ftle_upper_bound_z1": -75.32,
+        "rho_geom": 9.545092968835073e-06
+      },
+      {
+        "label": "(a_4, a_5)",
+        "wall_lo": 4,
+        "wall_hi": 5,
+        "a_lo": 0.693147,
+        "a_hi": 0.804719,
+        "a_mid": 0.748933,
+        "Gamma_mid": 52.6985,
+        "delta_phi_mid": -2.6334,
+        "delta_W_mean": 1.632,
+        "ratio_abs_dW_over_Gamma": 0.03097,
+        "ftle_upper_bound_z1": -100.13,
+        "rho_geom": 7.6151704778296915e-06
+      },
+      {
+        "label": "(a_5, a_7)",
+        "wall_lo": 5,
+        "wall_hi": 7,
+        "a_lo": 0.804719,
+        "a_hi": 0.972955,
+        "a_mid": 0.888837,
+        "Gamma_mid": 70.8437,
+        "delta_phi_mid": -2.8049,
+        "delta_W_mean": 1.6222,
+        "ratio_abs_dW_over_Gamma": 0.0229,
+        "ftle_upper_bound_z1": -136.44,
+        "rho_geom": 3.948546839102031e-11
+      },
+      {
+        "label": "(a_7, a_8)",
+        "wall_lo": 7,
+        "wall_hi": 8,
+        "a_lo": 0.972955,
+        "a_hi": 1.039721,
+        "a_mid": 1.006338,
+        "Gamma_mid": 90.5381,
+        "delta_phi_mid": -2.9995,
+        "delta_W_mean": 1.6656,
+        "ratio_abs_dW_over_Gamma": 0.0184,
+        "ftle_upper_bound_z1": -175.75,
+        "rho_geom": 5.565015766020279e-06
+      },
+      {
+        "label": "(a_8, a_9)",
+        "wall_lo": 8,
+        "wall_hi": 9,
+        "a_lo": 1.039721,
+        "a_hi": 1.098612,
+        "a_mid": 1.069167,
+        "Gamma_mid": 103.1292,
+        "delta_phi_mid": -3.1094,
+        "delta_W_mean": -1.9142,
+        "ratio_abs_dW_over_Gamma": 0.01856,
+        "ftle_upper_bound_z1": -208.09,
+        "rho_geom": 5.2665766971666725e-06
+      }
+    ],
+    "sealed_high_anchors": [
+      {
+        "label": "a=1.30 (v.46 Path 5b)",
+        "a": 1.3,
+        "lam_even": 6.4207631043e-62,
+        "phi_weil": 70.45036939569728,
+        "phi_geom": 73.761975694058,
+        "delta_phi": -3.311606298360715,
+        "Gamma_geom": 165.69032200247517
+      },
+      {
+        "label": "a=1.40 (v.47 Path 5b)",
+        "a": 1.4,
+        "lam_even": 1.0179019028e-77,
+        "phi_weil": 88.64065430486414,
+        "phi_geom": 92.1415776667356,
+        "delta_phi": -3.5009233618714575,
+        "Gamma_geom": 203.1495259478304
+      },
+      {
+        "label": "a=1.86 (v.47 A100 p=41)",
+        "a": 1.86,
+        "lam_even": 2.2529862746901733e-211,
+        "phi_weil": 242.51659902616356,
+        "phi_geom": 246.4786494657117,
+        "delta_phi": -3.962050439548136,
+        "Gamma_geom": 515.0436695457826
+      },
+      {
+        "label": "a=1.90 (v.47 A100 p=43)",
+        "a": 1.9,
+        "lam_even": 5.712869051152181e-230,
+        "phi_weil": 263.9259250151783,
+        "phi_geom": 267.9326403146521,
+        "delta_phi": -4.006715299473797,
+        "Gamma_geom": 558.2316512436632
+      }
+    ],
+    "sealed_macro_stretches": [
+      {
+        "label": "[1.30 -> 1.40]",
+        "a_lo": 1.3,
+        "a_hi": 1.4,
+        "a_mid": 1.35,
+        "Gamma_mid": 184.4199,
+        "delta_phi_mid": -3.4063,
+        "delta_W_mean": 1.8932,
+        "ratio_abs_dW_over_Gamma": 0.01027,
+        "ftle_upper_bound_z1": -363.05,
+        "ftle_ratio_vs_v195": 3170.8
+      },
+      {
+        "label": "[1.40 -> 1.86]",
+        "a_lo": 1.4,
+        "a_hi": 1.86,
+        "a_mid": 1.63,
+        "Gamma_mid": 359.0966,
+        "delta_phi_mid": -3.7315,
+        "delta_W_mean": 1.0025,
+        "ratio_abs_dW_over_Gamma": 0.00279,
+        "ftle_upper_bound_z1": -714.19,
+        "ftle_ratio_vs_v195": 6237.5
+      },
+      {
+        "label": "[1.86 -> 1.90]",
+        "a_lo": 1.86,
+        "a_hi": 1.9,
+        "a_mid": 1.88,
+        "Gamma_mid": 536.6377,
+        "delta_phi_mid": -3.9844,
+        "delta_W_mean": 1.1166,
+        "ratio_abs_dW_over_Gamma": 0.00208,
+        "ftle_upper_bound_z1": -1069.04,
+        "ftle_ratio_vs_v195": 9336.6
+      }
+    ],
+    "universal_interwall_rho_geom_ub": 3.9454774854311274e-05,
+    "universal_interwall_tube_gain": 1.000039456331595,
+    "mrsm_rq54_public_c_host": 0.9444444444444444,
+    "mrsm_rq54_public_tube_gain": 18.0,
+    "v195_historical_ftle_ref": -0.1145
+  },
+  "lean4_lake_purecore_updated": {
+    "lean_version": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+    "lake_version": "Lake version 5.0.0-src+797c613 (Lean version 4.24.0)",
+    "lake_build_sec": 0.14,
+    "n_modules": 7,
+    "modules": [
+      "FmetV47/DarbouxGaugeCore.lean",
+      "FmetV47/InterWallLyapunovCore.lean",
+      "FmetV47/OrderedFieldCore.lean",
+      "FmetV47/Path6CertificationCore.lean",
+      "FmetV47/RecordWitnesses.lean",
+      "FmetV47/StieltjesAsymptoticsCore.lean",
+      "FmetV47.lean"
+    ],
+    "total_declarations": 123,
+    "theorems_audited": 107,
+    "theorems_strictly_zero_axioms": 107,
+    "tarball_sha256": "3e1b8f7b45fffd0f7ce076b12b6e4743ba1cbf9b312395cb7ad9a91c80e14480",
+    "audit_txt_sha256": "04b5b35bfb0c68cd2752759f31dbe6753081786aa709546ab42bf430b10abeeb"
+  },
+  "figure_600dpi": {
+    "path": "/content/drive/MyDrive/FMET_v47/fig_v47_interwall_lyapunov_Wgeom.png",
+    "sha256": "0edc61a0eba576275e1ecb8f9a9e36e6b7f8d6f315c950764a9b43f1640686aa",
+    "size_bytes": 984956
+  }
+}

@@ -1,0 +1,539 @@
+% !TeX program = lualatex
+% FMET v.47 -- corrected LuaLaTeX edition (5 December 2026)
+% Author: Federico Maya (ORCID 0009-0002-3837-7543)
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,margin=2.1cm]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+\hypersetup{
+  pdftitle={The Federico Maya Eternity Theorem v.47 (corrected edition)},
+  pdfauthor={Federico Maya (ORCID 0009-0002-3837-7543)},
+  pdfsubject={RH-free certified finite-window Weil positivity, 500M-zero Stieltjes evidence, zero-axiom Lean 4 Pure-Core},
+  pdfkeywords={Federico Maya Eternity Theorem; RENASCENT-Q; Weil positivity; Lean 4; ball arithmetic; Kaiser-Bessel; constructal law}
+}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\tagD}{\textbf{[D]}}
+\newcommand{\tagDL}{\textbf{[D, LEAN]}}
+\newcommand{\tagDC}{\textbf{[D, CA]}}
+\newcommand{\tagA}{\textbf{[A]}}
+\newcommand{\tagP}{\textbf{[P]}}
+\newcommand{\tagC}{\textbf{[C]}}
+\newcommand{\tagR}{\textbf{[R]}}
+\newcommand{\Ltwo}{L^{2}}
+\newcommand{\ceven}{c_{0}^{\mathrm{even}}}
+\newcommand{\codd}{c_{0}^{\mathrm{odd}}}
+\newcommand{\Wg}{W_{\mathrm{geom}}}
+\newcommand{\Gg}{\Gamma_{\mathrm{geom}}}
+\newcommand{\scert}{s_{\mathrm{cert}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sha}[1]{{\ttfamily\scriptsize #1}}
+
+\makeatletter\renewcommand{\_}{\textunderscore\allowbreak}\makeatother
+\emergencystretch=2.5em
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries The Federico Maya Eternity Theorem v.47\par}
+\vspace{6pt}
+{\large\bfseries Unconditional (RH-Free) Certified Weil Positivity Past the Prime Walls $2^{4}=16$, $p=41$, and $p=43$ ($a=1.90$) via Kaiser--Bessel $K_{\gamma,4}$ Path~6 GPU A100 Certification \tagDC, High-Precision 500,625,185-Zero Evidence for the Riemann--Stieltjes $1/L^{2}$ Law \tagA/\tagC, and 107/107 Zero-Axiom Lean~4.24.0 Pure-Core Theorems (incl.\ Inter-Wall Lyapunov Audit) \tagDL\par}
+\vspace{10pt}
+{\large Federico Maya\par}
+{Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)\par}
+{Independent researcher, San José, Costa Rica\par}
+{ORCID: \href{https://orcid.org/0009-0002-3837-7543}{0009-0002-3837-7543}\par}
+\vspace{6pt}
+{December 5, 2026 (UTC) --- corrected LuaLaTeX edition\par}
+{New version of FMET v.46 (DOI: \href{https://doi.org/10.5281/zenodo.24792814}{10.5281/zenodo.24792814}; Concept DOI: \href{https://doi.org/10.5281/zenodo.18663868}{10.5281/zenodo.18663868})\par}
+\end{center}
+
+\begin{abstract}
+\noindent The Federico Maya Eternity Theorem v.47 (FMET v.47) extends the cryptographically sealed, reproducible baseline of FMET v.46 across three synchronized pillars under a strict epistemic protocol (\S\ref{sec:rings}). Throughout, \emph{unconditional} means \emph{without assuming the Riemann Hypothesis (RH) or any information on the zeros of $\zeta(s)$}; every such result is a certified statement on a finite window.
+\begin{enumerate}[leftmargin=1.4em]
+\item \textbf{Pillar 1 --- Front F-O2: RH-free certified Weil positivity \tagDC\ + \tagDL.} Path~5b (python-flint arb, 215 dps, 2,040 modes/parity) crosses the fourth-power wall $2^{4}=16$ at $L=1.40$ with $\ceven(1.40)\ge 9.9754386472\times10^{-78}$ and $\codd(1.40)\ge 1.5396313228\times10^{-73}$, the strongest certified floors at this window ($+24.69\%$ and $+53.96\%$ tighter than Durmagambetov~\cite{durm2692}). The new hybrid engine Path~6~V3 --- prime-operator Schur-norm truncation $\|\Pi_b\|$, the fourth-power Kaiser--Bessel kernel $K_{\gamma,4}$ (transition width $X_\eps$ compressed $2.3\times$--$2.4\times$ relative to $\mathrm{sinc}^{2M}$), spectral deflation, and 976-bit audited exact FFT-128 / \texttt{cublasZgemmStridedBatched} convolutions on an NVIDIA A100-SXM4-80GB anchored in FLINT arb --- moves the certified frontier beyond the previously published $a=1.82$ ($p\le37$)~\cite{durm2774}: it crosses $p=41$ at $a=1.86$ ($\ceven(1.86)\ge4.0404274672\times10^{-212}$, $\codd(1.86)\ge4.2049570599\times10^{-207}$) and both $p=41$ and $p=43$ (21 active prime powers) at $a=1.90$:
+\[
+\ceven(1.90)\ge 9.7812208889\times10^{-231},\qquad \codd(1.90)\ge 1.1053671483\times10^{-225},
+\]
+with a $+22.5$-decade certified signal-to-error cushion and zero FFT rounding bits ($\max|x-\mathrm{rint}(x)|\le3.40\times10^{-4}<1/2$). The passage from the operator to the constant is stated as an explicit bridge lemma (Lemma~\ref{lem:bridge}).
+\item \textbf{Pillar 2 --- 500M-zero Riemann--Stieltjes $S^{2}$ audit \tagA/\tagC.} Streaming 500,625,185 genuine Platt/LMFDB zeros ($T_{\max}=193{,}645{,}999.995$) in 106-bit double-double arithmetic anchored at 40 dps in acb, the falsifiable $1/L^{2}$ compression law committed in FMET v.46 passes its test with high-precision evidence: $\hat p_{\mathrm{global}}=2.061\pm0.160$ (99\% CI $[1.648,2.474]$, rival $1/L$ excluded at $6.6\sigma$), cumulative $\sum\Delta\mathrm{BIC}(M_2>M_1)=+918.19$, $12.2\sigma$--$31.4\sigma$ separation on all 8 canonical composites in $[250\mathrm{M},500\mathrm{M}]$, five new two-prime composites (including $u=48=2^{4}\cdot3$), and collapse of all 7 three- and four-prime null controls ($u=210$ down to $2.313\times10^{-5}$).
+\item \textbf{Pillar 3 --- Lean~4.24.0 / Lake~5.0.0 Pure-Core \tagDL.} The seven-module library \texttt{FMET\_v47\_Lean4\_PureCore} (0 Mathlib, 0 \texttt{sorry}, 0 \texttt{native\_decide}, 0 \texttt{axiom}) builds cleanly and passes exhaustive \texttt{\#print axioms} verification: 107/107 theorems depend on no axioms (123 declarations). It covers Theorem~15 (exact Darboux--Gauge coupling), Theorems~16--21 (Path~6 algebraic spine), a constructive census of all 21 prime powers $q\le44$, seven \texttt{rfl} witnesses, and Theorems~22--26 (inter-wall Lyapunov audit, unifying MST v.3 and the MRSM / RENASCENT-Q v.54 $18\eta$ tube). Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.
+\end{enumerate}
+A constructal reading of the programme (\S\ref{sec:constructal}) shows the certified frontier advancing wall by wall along the law $-\ln c_0\approx4\pi e^{2a}-10a-15.5$ with a structured, almost constant offset.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+%=====================================================================
+\section{Introduction, Epistemic Architecture, and Context}
+
+\subsection{Continuity from FMET v.46 and the Epistemic Protocol}\label{sec:rings}
+
+In FMET v.46~\cite{fmet46} we unified arbitrary-precision ball arithmetic, zero-axiom Lean~4.24.0 Pure-Core verification, and the atemporal $SL(2,\mathbb{R})$ Krein--Darboux gauge architecture $\Wg(a)=\tfrac72-4\pi e^{2a}$, certifying RH-free Weil positivity up to $L=1.30$ ($p\le13$, 9 active prime powers), and committed a falsifiable quantitative prediction for 500,000,000 Riemann zeros ($1/L^{2}$ versus $1/L$ compression of discrete--continuous Riemann--Stieltjes $S^{2}$ intermodulation beats).
+
+FMET v.47 executes both fronts and lifts the certified finite-window Weil frontier by 169 orders of magnitude --- from $c_0(1.30)\ge6.42\times10^{-62}$ ($p\le13$) to $c_0(1.90)\ge9.78\times10^{-231}$ ($p\le43$, 21 active prime powers).
+
+\begin{definition}[Unconditional]\label{def:uncond}
+In this work a statement is \emph{unconditional} (or \emph{RH-free}) when its proof uses no hypothesis on the zeros of $\zeta(s)$ --- in particular not RH, GRH or ERH --- and no external automorphic premise. Unconditional certificates are statements on finite windows $0<a\le1.90$; they do not, by themselves, give positivity for all $a$.
+\end{definition}
+
+Every claim belongs to exactly one tag of the protocol (Table~\ref{tab:rings}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Epistemic protocol of FMET v.47.}\label{tab:rings}
+\begin{tabularx}{\linewidth}{@{}l l X@{}}
+\toprule
+Tag & Engine / status & Exact scope in FMET v.47\\
+\midrule
+\tagDL & Lean 4.24.0 / Lake 5.0.0 & Seven-module \texttt{FMET\_v47\_Lean4\_PureCore} (0 Mathlib, 0 \texttt{sorry}, 0 \texttt{native\_decide}; 107/107 theorems at 0 axioms): Theorems 15--26, prime-power census $q\le44$, kernel witnesses. Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.\\
+\tagDC & FLINT arb/acb + audited exact FFT--ZGEMM & Deduced, computer-assisted and RH-free: Weil coercivity on $\Ltwo(-a,a)$ at $a=1.40$ (Path 5b, $2^{4}=16$), $a=1.86$ (Path 6 A100, $p=41$) and $a=1.90$ (Path 6 A100, $p=41,43$); sealed anchors on $[1.30,1.90]$; 40-dps acb phase anchors of the 500M run.\\
+\tagA & Data and trust base & Genuineness and stated precision ($\pm2^{-102}$) of the Platt/LMFDB zero files; correctness of FLINT/arb, cuSOLVER with Rump--Higham verification, and the device audit, as is standard for computer-assisted proofs.\\
+\tagC & Conjecture / numerical evidence & The $1/L^{2}$ compression law (strong 500M-zero evidence); Fuchs parity scaling; the inter-wall plateau-dominance trend (arb-evaluated, $N=92$); the trend law for $-\ln c_0(a)$ and its offset (\S\ref{sec:constructal}).\\
+\tagP & External premise & Global RH / GRH; plateau dominance for all $a\to\infty$; external automorphic period programmes (Alpöge / Liu~\cite{liu}). Never assumed in Pillars 1--3, never verified here.\\
+\tagR & Withdrawn & Nothing withdrawn in v.47; earlier wording is superseded where Appendix~\ref{app:errata} says so.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Context: Finite-Window Direct Weil Positivity and Global Automorphic Strategies}
+
+\begin{remark}[Two complementary regimes]
+Both lines converge on the same quadratic Weil functional $W$, in complementary regimes.
+\begin{enumerate}[leftmargin=1.4em]
+\item \emph{Direct finite-window certification} (\tagDC\ and \tagDL, this work). In Front F-O2 we certify strict coercivity $Q_a\ge c_0(a)\,I>0$ directly on $\Ltwo(-a,a)$ with no external premise, no assumption on the zeros of $\zeta(s)$, and full interval enclosure in FLINT arb. Single-window positivity now passes the walls $2^{4}=16$ ($a=1.40$, Path 5b), $p=41$ ($a=1.86$, $c_0\ge4.0404\times10^{-212}$) and $p=43$ ($a=1.90$, $c_0\ge9.7812\times10^{-231}$), confronting directly the super-exponential Landau--Widom / Fuchs decay $c_0(a)\asymp\exp(-4\pi e^{2a}+O(a))$, which the Krein--Darboux gauge architecture (Theorem~15, zero axioms in \texttt{DarbouxGaugeCore.lean}) isolates structurally as the atemporal $SL(2,\mathbb{R})$ backbone $\Wg(a)=\tfrac72-4\pi e^{2a}$. Every certified bound is self-contained and reproducible; extending it to all $a$ is the open global step.
+\item \emph{Global automorphic period strategies} (\tagP, external literature). Recent global proposals --- notably the framework of Alpöge (see the written exposition of Liu~\cite{liu} and independent verification records~\cite{alpoge-cmp,sinf}) --- aim to bypass the window-by-window barrier $\exp(-4\pi e^{2a})$ by realizing multi-scale Weil self-pairings $W(1_A+c\,1_B)$ as determinants of automorphic periods on $O(2,n)$, $n\to\infty$.
+\end{enumerate}
+All global automorphic claims stay in \tagP: they are neither invoked nor verified by FMET v.47, and the results of Pillars 1--3 stand independently of the outcome of community review of \tagP.
+\end{remark}
+
+%=====================================================================
+\section{\texorpdfstring{Pillar 1 (Front F-O2): RH-Free Certified Weil Positivity from $a=1.40$ to $a=1.90$ ($p\le43$)}{Pillar 1 (Front F-O2): RH-Free Certified Weil Positivity from a=1.40 to a=1.90 (p<=43)}}
+
+\subsection{\texorpdfstring{Stage I: Crossing the Fourth-Power Wall $2^{4}=16$ at $L=1.40$ (Path 5b)}{Stage I: Crossing the Fourth-Power Wall 2^4=16 at L=1.40 (Path 5b)}}
+
+At $L=1.40$ ($e^{2L}=e^{2.80}\approx16.444647\in(16,17)$) the Weil operator crosses the fourth-power wall $2^{4}=16$ at $L_{16}=2\ln2\approx1.38629436$, activating the ten prime powers $\{2,3,4,5,7,8,9,11,13,16\}$. Scaling the two-zone convex-secant Schur engine (Path 5b) to 215 dps, $N_p=2{,}040$ Legendre modes per parity, $Q_{\mathrm{GL}}=224$, $Q_{\mathrm{spike}}=52$, $T_1=2{,}500$, $T_{\inf}=1{,}757{,}000$ and $\beta_0=2.25$ yields \tagDC:
+\begin{itemize}
+\item Stage 1 dyadic Schur defect: $\delta_{\mathrm{Schur}}\le1.991798505<\beta_0=2.25$ (certified tail margin $\ge0.258201494$).
+\item Stage 4 Rump--Gershgorin SPD enclosure (arb):
+\[
+\codd(1.40)\ge1.5396313228010\times10^{-73}\ (\lambda_{\mathrm{est}}=1.5710523702\times10^{-73}),\]
+\[\ceven(1.40)\ge9.9754386472400\times10^{-78}\ (\lambda_{\mathrm{est}}=1.0179019028\times10^{-77}).
+\]
+\end{itemize}
+\textbf{One-to-one normalization against Durmagambetov~\cite{durm2692}.} Our 2,040-mode even estimate $\lambda^{\mathrm{even}}_{\mathrm{est}}=1.0179\times10^{-77}$ lies inside Durmagambetov's $K=180$ Ritz bracket $[8.00\times10^{-78},\,1.22\times10^{-77}]$, confirming exact 1:1 operator normalization while tightening the certified lower bounds by $+24.69\%$ (even) and $+53.96\%$ (odd, versus $1.0\times10^{-73}$). These Path 5b values are the strongest certified floors at $L=1.40$; the Path 6 run at the same window (Table~\ref{tab:ladder}) is a consistency cross-check.
+
+\subsection{\texorpdfstring{Path 6 V3 Architecture: Kaiser--Bessel $K_{\gamma,4}$, Spectral Deflation, and Audited GPU FFT--ZGEMM}{Path 6 V3 Architecture: Kaiser--Bessel K_gamma,4, Spectral Deflation, and Audited GPU FFT--ZGEMM}}
+
+To pass the Path 5b complexity ceiling and the previously published $a=1.82$ ($p\le37$) frontier~\cite{durm2774}, we built the hybrid CUDA/C/FLINT engine Path 6 V3, which combines four innovations:
+\begin{enumerate}[leftmargin=1.4em]
+\item \textbf{Prime-operator Schur norm cutoff $\|\Pi_b\|$.} On the padded window $[-b,b]$ ($b=a+\eps/2$) an 80,000-cell Schur test certified in arb bounds $\|\Pi_b\|_{\Ltwo(-b,b)}\le\Lambda_b$, replacing pointwise prime envelopes $A_b$ by the far smaller operator norm $\Lambda_b$ (e.g.\ $\Lambda_{2.00}=7.975964$).
+\item \textbf{Fourth-power Kaiser--Bessel window $K_{\gamma,4}$.} Replacing the classical $\mathrm{sinc}^{2M}$ cutoff by
+\[
+K_{\gamma,4}(u):=c_{\gamma,4}\left(\frac{\sinh\sqrt{\gamma^{2}-(\alpha u)^{2}}}{\sqrt{\gamma^{2}-(\alpha u)^{2}}}\right)^{4},\qquad \alpha=\frac{\eps}{4},
+\]
+preserves non-negativity ($K_{\gamma,4}\ge0$, Theorem~17b) and exponential type $\le\eps$ (Theorem~17), admits an elementary closed-form tail bound via $|\sin r/r|^{4}\le r^{-4}$, and compresses the transition half-width $X_\eps$ by $2.30\times$--$2.38\times$ (e.g.\ $X_\eps=2{,}730$ at $a=1.86$ versus $5{,}532$ for $\mathrm{sinc}^{2M}$ at $a=1.82$).
+\item \textbf{Spectral deflation (Proposition 4 / Theorem 16).} Deflating the $k$ lowest approximate modes $V\in\mathbb{R}^{N\times k}$ via $B:=R_{\mathrm{GL}}+VV^{T}$ lifts the bulk spectrum to $\scert\approx0.17$--$0.18$, certified in $<1.1$\,s by FP64 cuSOLVER Cholesky plus Rump--Higham~\cite{rump}, and reduces the infinite-precision problem to the $k\times k$ Schur complement $M_k:=I_k-V^{T}B^{-1}V$.
+\item \textbf{Audited exact 976-bit GPU convolutions (FFT-128 + batched ZGEMM).} Each fixed-point number is split into $S\le62$ balanced base-$2^{16}$ signed digits in $[-32768,32767]$; convolutions run on A100 FP64 Tensor Cores via packed real-to-complex FFT-128 and \texttt{cublasZgemmStridedBatched}, with an atomic device tracker auditing $\max|x-\mathrm{rint}(x)|$ on every inverse-FFT entry. By Theorem~19 \tagDL, $\max|x-\mathrm{rint}(x)|<\tfrac12$ guarantees zero bits of convolution rounding error. Downward Miller recurrences ($W\le17\times64=1{,}088$ fractional bits) run on GPU and are cross-checked on every quadrature node against exact FLINT arb $(j_0,j_1)$.
+\end{enumerate}
+
+\subsection{\texorpdfstring{Main Theorem: RH-Free Strict Positivity of $Q_a$ on $\Ltwo(-1.90,1.90)$}{Main Theorem: RH-Free Strict Positivity of Q_a on L2(-1.90,1.90)}}
+
+Before the record runs, the A100 engine passed (i) a bit-for-bit GPU FFT-128 ZGEMM self-test (880 bits, 0 mismatches, $\max\text{frac\_err}=6.485\times10^{-5}$) and (ii) a full $a=1.40$ (odd) calibration in 31.8\,s matching the CPU Path 6 certificate to 7 significant digits ($\lambda_{\mathrm{Schur}}=1.433927\times10^{-73}$).
+
+Let $Q_a(u):=W(u*u^{*})$ be the quadratic Weil functional on $\Ltwo(-a,a)=\Ltwo_{\mathrm{even}}(-a,a)\oplus\Ltwo_{\mathrm{odd}}(-a,a)$, whose parity sectors have the spectral representation
+\begin{equation}\label{eq:Qa}
+Q_a^{\mathrm{even/odd}}(u)=\frac1\pi\int_0^\infty\bigl(W(t)-p_a(t)\bigr)\,|\hat u(t)|^{2}\,dt\;\pm\;2\left|\int_{-a}^{a}u(x)\,\phi_{\pm}(x)\,dx\right|^{2},\qquad \phi_{+}=\cosh\tfrac{x}{2},\ \phi_{-}=\sinh\tfrac{x}{2},
+\end{equation}
+with $W(t)=\mathrm{Re}\,\psi\!\left(\tfrac14+\tfrac{it}{2}\right)-\ln\pi$ and $p_a(t)=\sum_{n=p^{k}\le e^{2a}}\frac{2\ln p}{\sqrt n}\cos(t\ln n)$. We write $\langle u,p_\pm\rangle$ for the inner products in the boundary term.
+
+\begin{theorem}[RH-free strict positivity and coercivity of $Q_{1.90}$ --- \tagDC\ + \tagDL]\label{thm:main}
+Without assuming the Riemann Hypothesis or using any zero of $\zeta(s)$, at $a=1.90$ ($e^{3.80}\approx44.7012\in(43,47)$, past the walls $p=41$ and $p=43$, all 21 active prime powers) $Q_{1.90}$ is strictly positive definite and coercive on the full infinite-dimensional space $\Ltwo(-1.90,1.90)$:
+\begin{align}
+Q^{\mathrm{odd}}_{1.90}(u)&\ge\codd(1.90)\,\|u\|^{2}_{\Ltwo},& \codd(1.90)&:=1.1053671483\times10^{-225}>0,\\
+Q^{\mathrm{even}}_{1.90}(u)&\ge\ceven(1.90)\,\|u\|^{2}_{\Ltwo},& \ceven(1.90)&:=9.7812208889\times10^{-231}>0.
+\end{align}
+In particular $Q_{1.90}(u)\ge c_0(1.90)\|u\|^{2}_{\Ltwo(-1.90,1.90)}>0$ for every nonzero $u$, with $c_0(1.90):=9.7812208889\times10^{-231}$.
+\end{theorem}
+
+\begin{corollary}[{Zero-extension monotonicity on $(0,1.90]$}]\label{cor:mono}
+By Theorem~18c (\texttt{theorem18c\_zero\_extension\_monotonicity}, zero axioms), every $a\in(0,1.90]$ and every nonzero $u\in\Ltwo(-a,a)$ satisfy $Q_a(u)\ge9.7812208889\times10^{-231}\,\|u\|^{2}_{\Ltwo(-a,a)}>0$.
+\end{corollary}
+
+\subsubsection*{The bridge lemma}
+
+The certificate is connected to the operator by one explicit inequality chain. Fix $a=1.90$, $\eps=0.20$, $\alpha=\eps/4=0.05$, $b=a+\eps/2=2.00$, $\gamma=157.0$, $T_0=22{,}047$, and set
+\[
+\kappa(t):=\int_{-T_0}^{T_0}K_{\gamma,4}(t-s)\,ds\in[0,1],\qquad
+\sigma(t):=W(t)-\kappa(t)\,p_b(t)-\bigl(1-\kappa(t)\bigr)\Lambda_b
+= W(t)-\Lambda_b+\kappa(t)\bigl(\Lambda_b-p_b(t)\bigr),
+\]
+\[
+Q_\sigma(u):=\frac1\pi\int_0^\infty\sigma(t)\,|\hat u(t)|^{2}\,dt\pm2|\langle u,p_\pm\rangle|^{2}.
+\]
+
+\begin{lemma}[Bridge: $Q_a\ge Q_\sigma\ge c_0\|u\|^{2}$]\label{lem:bridge}
+For every $u\in\Ltwo(-a,a)$ of fixed parity,
+\[
+Q_a(u)\;\ge\;Q_\sigma(u)\;\ge\;c_0\,\|u\|^{2}_{\Ltwo},\qquad c_0=\scert\cdot\min\bigl(1,\lambda_{\min}(I_{48}-V^{T}Y)\bigr)-\eps_{\mathrm{quad}}-\|B_{\mathrm{tail}}\|_{2},
+\]
+with the parity-wise certified values of Theorem~\ref{thm:main}. In the run $\lambda_{\min}(I_{48}-V^{T}Y)<1$, so $c_0=\scert\,\lambda_{\min}(I_{48}-V^{T}Y)$ up to the two subtracted error terms.
+\end{lemma}
+
+\begin{proof}
+\emph{First inequality} (analytic, \tagD). (i) Since $\mathrm{supp}\,u\subseteq[-a,a]$, the function $|\hat u|^{2}$ is the Fourier transform of $u*u^{*}$, supported in $[-2a,2a]$; prime powers with $\ln n>2a$ contribute nothing, so $\int p_a|\hat u|^{2}=\int p_b|\hat u|^{2}$, i.e.\ $\langle\Pi_a u,u\rangle_{\Ltwo(-a,a)}=\langle\Pi_b u,u\rangle_{\Ltwo(-b,b)}$. (ii) Write $K_{\gamma,4}=c_{\gamma,4}\psi_\gamma^{2}$ with $\int_{\mathbb{R}}K_{\gamma,4}=1$. By Theorems~17 and 17b \tagDL, $K_{\gamma,4}\ge0$ and $\psi_\gamma$ has exponential type $\le2\alpha=\eps/2$; by Paley--Wiener, for every $s$, $\psi_\gamma(\cdot-s)\hat u=\hat v_s$ with $\mathrm{supp}\,v_s\subseteq[-b,b]$. (iii) The arb-certified Schur bound $\|\Pi_b\|\le\Lambda_b$ \tagDC\ gives $\langle(\Lambda_bI-\Pi_b)v_s,v_s\rangle\ge0$ for every $s$. Integrating over $|s|>T_0$ and using $\int_{|s|>T_0}K_{\gamma,4}(t-s)\,ds=1-\kappa(t)$ yields $\int_0^\infty(1-\kappa)(\Lambda_b-p_b)|\hat u|^{2}\,dt\ge0$. Subtracting this non-negative quantity from the prime part of~\eqref{eq:Qa} turns $W-p_b$ into $W-p_b-(1-\kappa)(\Lambda_b-p_b)=\sigma$, hence $Q_a(u)\ge Q_\sigma(u)$.
+
+\emph{Second inequality} (\tagDC, algebraic transfer \tagDL). (iv) Since $W'(t)>0$ on $(0,\infty)$, for $t\ge T_c=T_0+X_\eps=25{,}439$ the arb bound $\tau_0(X_\eps)=2\int_{X_\eps}^\infty K_{\gamma,4}\le10^{-269.84}$ gives $\sigma(t)\ge\beta:=0.330198>0$; dropping the non-negative integral over $[T_c,\infty)$ gives $Q_\sigma(u)\ge\langle R_{\mathrm{exact}}u,u\rangle$ with $\langle R_{\mathrm{exact}}u,u\rangle=\beta\|u\|^{2}+\frac1\pi\int_0^{T_c}(\sigma-\beta)|\hat u|^{2}\pm2|\langle u,p_\pm\rangle|^{2}$. (v) In the sign-adjusted orthonormal Legendre basis, $|\hat{\tilde e}_{n}(t)|=\sqrt{2a(2n+1)}\,|j_n(at)|$ and $|j_n(x)|\le x^{n}/(2n+1)!!$ bound the off-diagonal and tail blocks beyond $N=36{,}009$ modes by $\|B_{\mathrm{tail}}\|_2,\|C_{\mathrm{tail}}\|_2<10^{-308}$ (so $\beta-\|C_{\mathrm{tail}}\|_2>0.330197$). (vi) Dyadic Bernstein-ellipse quadrature on 156 panels ($Q=1{,}056$ nodes each) certifies $\|R_N-R_{\mathrm{GL}}\|_2\le\eps_{\mathrm{quad}}\le1.701\times10^{-261}$. (vii) With $B=R_{\mathrm{GL}}+VV^{T}\ge\scert I_N$ (Rump--Higham), Theorem~16 \tagDL\ gives $R_{\mathrm{GL}}\ge\scert\min(1,\mu)I_N$, $\mu=\lambda_{\min}(I_{48}-V^{T}B^{-1}V)$. Solving $BY=V-E$ to 976 bits with audited residual (Schur perturbation $\le1.770\times10^{-252}$) and Ostrowski--Gershgorin congruence (Theorem~20 \tagDL) certifies $\lambda_{\min}(I_{48}-V^{T}Y)\ge6.454194\times10^{-225}$ (odd) and $\ge5.712869\times10^{-230}$ (even), above all error terms by $+27.5$ and $+22.5$ decades. Substituting into Theorems~18 and 18b \tagDL\ gives the stated $c_0$; every arithmetic inequality is cross-checked by \texttt{rfl} in \texttt{RecordWitnesses.lean}.
+\end{proof}
+
+\begin{remark}[Tails]\label{rem:tails}
+All neglected tail contributions are bounded in the certified arithmetic below $e^{-700}\approx10^{-304}$ (in particular $\|B_{\mathrm{tail}}\|_2,\|C_{\mathrm{tail}}\|_2<10^{-308}$) and are recorded as $0$ in the certificate JSON. Because $c_0\ge10^{-231}$, subtracting them leaves all eleven printed significant digits of $\ceven$ and $\codd$ unchanged.
+\end{remark}
+
+\begin{remark}[Trust base]
+Lemma~\ref{lem:bridge} is \tagDC: deduced, with its numerical inequalities certified by interval arithmetic. Its trust base \tagA\ is the correctness of FLINT/arb, of the cuSOLVER Cholesky with Rump--Higham verification, and of the device audit --- the standard base of computer-assisted proofs. The analytic step (i)--(iii) and the algebraic transfer are proof-level; Lean certifies the algebraic transfer and the witnesses, not the Weil form itself.
+\end{remark}
+
+\subsection{The Certified Ladder (169 Decades) and Spectral Cross-Checks}
+
+Tables~\ref{tab:ladder} and~\ref{tab:audit} summarize the certified RH-free Weil ladder across 169 orders of magnitude, from FMET v.46 ($a=1.30$) to the new frontier at $a=1.90$, together with the Fuchs parity scaling law~\cite{acl} (Figure~\ref{fig:ladder}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Certified F-O2 ladder (RH-free) \tagDC, FMET v.46 $\to$ v.47 (169 orders of magnitude).}\label{tab:ladder}
+\begin{tabular}{@{}l l l l l r@{}}
+\toprule
+$a$ & Prime wall (\#P) & Method & $\codd(a)$ & $\ceven(a)$ (min) & $\lambda_{\mathrm{odd}}/\lambda_{\mathrm{even}}$\\
+\midrule
+1.30 & $p=13$ (9) & Path 5b (v.46 baseline) & $\ge5.9866\times10^{-58}$ & $\ge6.4208\times10^{-62}$ & 9,323.8\\
+1.40 & $2^{4}=16$ (10) & \textbf{Path 5b (v.47) --- strongest} & $\ge1.5396\times10^{-73}$ & $\ge9.9754\times10^{-78}$ & 15,434.2\\
+1.40 & $2^{4}=16$ (10) & Path 6 $K_{\gamma,4}$ (cross-check) & $\ge4.3018\times10^{-74}$ & $\ge2.7518\times10^{-78}$ & 15,632.6\\
+1.86 & $p=41$ (20) & Path 6 A100 $K_{\gamma,4}$ (880 b) & $\ge4.2050\times10^{-207}$ & $\ge4.0404\times10^{-212}$ & 103,942.7\\
+1.90 & $p=41,43$ (21) & Path 6 A100 $K_{\gamma,4}$ (976 b) & $\ge1.1054\times10^{-225}$ & $\ge9.7812\times10^{-231}$ & 112,976.4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{Path 6 A100-SXM4-80GB certification audit for $a=1.86$ ($p=41$) and $a=1.90$ ($p=41,43$).}\label{tab:audit}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+Certified parameter / audit metric & $a=1.86$ (108.06 min) & $a=1.90$ (181.89 min)\\
+\midrule
+Padded Schur bound ($b$, max $q_b$, $\Lambda_b$) & 1.97, 49, 7.706247 & 2.00, 53, 7.975964\\
+Kaiser--Bessel ($\gamma$, $X_\eps$, $\log_{10}\tau_0$) & 139.0, 2,730, $-238.6$ & 157.0, 3,392, $-269.84$\\
+Horizons ($T_0$, $T_c$, $\beta$) & 16,975, 19,705, 0.344504 & 22,047, 25,439, 0.330198\\
+Modes / deflation / precision ($N$, $k$, $S$, $W$) & 27,306, 44, 56 (880 b), $16\times64$b & 36,009, 48, 62 (976 b), $17\times64$b\\
+Dyadic GL quadrature ($Q$, panels, $M_{\mathrm{fine}}$) & 624, 210, 131,040 & 1,056, 156, 164,736\\
+$\eps_{\mathrm{quad}}$ / max $w_{\mathrm{rad}}$ & $\le2.508\times10^{-234}$ / $6.491\times10^{-239}$ & $\le1.701\times10^{-261}$ / $4.611\times10^{-270}$\\
+Deflated floor $\scert$ (odd / even) & 0.17955983 / 0.17933653 & 0.17126339 / 0.17121381\\
+Raw residual $\|E_{\mathrm{raw}}\|_F$ (odd / even) & $\le2.770/2.903\times10^{-251}$ & $\le1.640/1.598\times10^{-281}$\\
+Total fixed-point error $\mathrm{err}_{\mathrm{fp}}$ (even) & $\le1.745\times10^{-222}$ & $\le3.029\times10^{-253}$\\
+Miller vs.\ arb check (even) & $2.094\times10^{-281}$ & $1.685\times10^{-300}$\\
+Max FFT-128 frac.\ error (odd / even) & $3.01\times10^{-4}$ / $3.01\times10^{-4}$ (0 bits) & $3.40\times10^{-4}$ / $3.36\times10^{-4}$ (0 bits)\\
+Schur $\lambda_{\min}(I-V^{T}Y)$ (even) & $2.252986\times10^{-211}$ & $5.712869\times10^{-230}$\\
+Signal / error cushion (even / odd) & $+10.4$ / $+15.4$ decades & $+22.5$ / $+27.5$ decades\\
+Global $\ceven(a)$ certified lower bound & $\ge4.0404274672\times10^{-212}$ & $\ge9.7812208889\times10^{-231}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Spectral cross-checks \tagC.}
+\begin{enumerate}[leftmargin=1.4em]
+\item \emph{Fuchs parity law} ($\delta_6/\delta_4\asymp e^{4a}$~\cite{acl}). From $a=1.40$ to $a=1.90$ ($\Delta a=0.50$, 153 decades, 11 prime-power walls) the odd/even ratio grows by $112{,}976.4/15{,}434.2=7.320\times$, against $e^{4\Delta a}=e^{2}=7.389\times$: agreement to $-0.93\%$.
+\item \emph{Asymptotic-law stability.} For the deflated Schur eigenvalue, $-\ln\lambda^{\mathrm{even}}_{\mathrm{Schur}}(1.86)=485.0331$ (residual $+0.5894$ against $4\pi e^{2a}-10a-15.5=484.4437$) and $-\ln\lambda^{\mathrm{even}}_{\mathrm{Schur}}(1.90)=527.8519$ (residual $+0.6202$ against $527.2317$): a drift of only $+0.031$ nats across 19 orders of magnitude.
+\item \emph{Simple ground mode.} At $a=1.90$ the five smallest eigenvalues of $M_{48}$ are $\{5.713\times10^{-230},4.311\times10^{-220},7.160\times10^{-211},3.593\times10^{-202},4.297\times10^{-194}\}$ (even) and $\{6.454\times10^{-225},1.991\times10^{-215},2.020\times10^{-206},4.044\times10^{-198},5.157\times10^{-190}\}$ (odd): a clean $\sim10^{9.9}$ gap above the fundamental mode.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\linewidth]{fig_v47_fo2_unconditional_ladder_a190.png}
+\caption{Certified F-O2 ladder (RH-free) \tagDC, $a=1.30$ to $a=1.90$ ($p\le43$, 169 orders of magnitude). Panel A: certified $\log_{10}\ceven(a)$ and $\log_{10}\codd(a)$ against the trend law $-(4\pi e^{2a}-10a-15.5)/\ln10$ and $-2\phi_{\mathrm{geom}}(a)/\ln10$. Panel B: parity ratio $\lambda_{\mathrm{odd}}/\lambda_{\mathrm{even}}$ tracking the Fuchs scaling $\propto e^{4a}$ to $-0.93\%$ across 153 decades \tagC. Panel C: precision-depth audit and certified cushions ($+10.4$ to $+27.5$ decades). The word ``Unconditional'' printed inside the sealed image is used in the sense of Definition~\ref{def:uncond} (RH-free); the image is kept byte-identical to its SHA-256 seal (Table~\ref{tab:sha}).}\label{fig:ladder}
+\end{figure}
+
+%=====================================================================
+\section{\texorpdfstring{Pillar 2: 500,625,185-Zero Riemann--Stieltjes $S^{2}$ Audit \tagA/\tagC}{Pillar 2: 500,625,185-Zero Riemann--Stieltjes S2 Audit [A]/[C]}}
+
+\subsection{Out-of-Core Streaming Architecture and High-Precision Anchoring}
+
+To test the falsifiable $1/L^{2}$ versus $1/L$ prediction committed in FMET v.46 (Table 5 there), we streamed 96 binary files of genuine Platt/LMFDB Riemann zeros~\cite{platt} (\texttt{zeros\_14.dat} through \texttt{zeros\_191546000.dat}, precision $\pm2^{-102}$; $N=500{,}625{,}185$ unique strictly increasing zeros up to $T_{\max}=193{,}645{,}999.995$) in 426\,s, using 8-thread Numba with Dekker/Knuth 106-bit double-double phase reduction and Neumaier compensated summation.
+\begin{itemize}
+\item \emph{Decoder and genuine-zero verification.} The first five zeros agree with reference values to $7.105\times10^{-15}$; Landau prime probes on \texttt{zeros\_14.dat} give $p_2=0.46483$ and $p_3=0.60154$, ruling out synthetic GUE data.
+\item \emph{Exact cross-check against FMET v.46.} On window \texttt{W00\_1M\_2M\_v46} ($L=11.8342$) all 8 canonical composites match v.46 to $\le0.0004\%$.
+\item \emph{40-dps acb anchoring} \tagDC. Across 65 logarithmic milestones up to $N=5\times10^{8}$ the maximum difference between Stirling phase evaluation and 40-dps FLINT acb is $5.960\times10^{-8}=2^{-24}$ (exactly one float64 ULP at $N\approx2^{29}$). The discrete--continuous Stieltjes $S^{2}$ balance was re-audited and sealed at $n\in\{1.5\mathrm{M},10\mathrm{M},100\mathrm{M},499\mathrm{M}\}$.
+\end{itemize}
+
+\subsection{\texorpdfstring{Falsifiable Test: High-Precision Evidence for the $1/L^{2}$ Compression Law}{Falsifiable Test: High-Precision Evidence for the 1/L2 Compression Law}}
+
+Across 12 disjoint logarithmic windows from 1M to 500M zeros, with 4-subblock jackknife standard errors, weighted least squares and log--log regression give
+\begin{equation}
+\hat p_{\mathrm{global}}=2.061\pm0.160\ \ (99\%\ \mathrm{CI}\ [1.648,2.474]),\qquad \sum_{u\in U_8}\Delta\mathrm{BIC}(M_2>M_1)=+918.19,
+\end{equation}
+consistent with $p=2.0$ ($1/L^{2}$) at $+0.38\sigma$ and excluding the rival $p=1.0$ ($1/L$) law at $6.6\sigma$. The prediction committed in v.46 therefore survived a test that could have refuted it; we record the $1/L^{2}$ law as \tagC\ with strong evidence. The analysis script stores this outcome under the identifier \texttt{CONFIRMED\_1\_OVER\_L2\_LAW} inside the hashed JSON; that identifier labels the test outcome, and its content is the numbers above. Table~\ref{tab:headline} reports the headline window $[250\mathrm{M},500\mathrm{M}]$ ($L_{\mathrm{mid}}=16.9687$), where every canonical composite lands on the v.46 $1/L^{2}$ prediction and excludes $1/L$ by $12.2\sigma$--$31.4\sigma$ (Figure~\ref{fig:stieltjes}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Headline $[250\mathrm{M},500\mathrm{M}]$ window ($N=2.5\times10^{8}$, $L_{\mathrm{mid}}=16.9687$): observed Blackman--Harris $T_{\mathrm{eff}}$ ratios versus FMET v.46 predictions ($1/L^{2}$ versus rival $1/L$).}\label{tab:headline}
+\begin{tabular}{@{}r r r r r r@{}}
+\toprule
+Composite $u$ & Observed BH\% & SE$_{\mathrm{jk}}$\% & v.46 pred.\ $1/L^{2}$ & Rival pred.\ $1/L$ & Rejection of $1/L$\\
+\midrule
+6 & 100.3016\% & 0.0072\% & 100.30\% & 100.42\% & $-16.4\sigma$\\
+10 & 100.4293\% & 0.0085\% & 100.43\% & 100.62\% & $-22.4\sigma$\\
+12 & 100.6215\% & 0.0175\% & 100.69\% & 100.99\% & $-21.1\sigma$\\
+14 & 100.5136\% & 0.0081\% & 100.53\% & 100.76\% & $-30.4\sigma$\\
+15 & 100.6787\% & 0.0112\% & 100.72\% & 101.03\% & $-31.4\sigma$\\
+18 & 100.6404\% & 0.0225\% & 100.80\% & 101.15\% & $-22.6\sigma$\\
+20 & 100.9163\% & 0.0175\% & 100.91\% & 101.30\% & $-21.9\sigma$\\
+24 & 100.9961\% & 0.0431\% & 101.06\% & 101.52\% & $-12.2\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{New two-prime composites and null-control collapse.} In $[250\mathrm{M},500\mathrm{M}]$ all five new two-prime composites converge smoothly toward 100\% ($u=28$: $101.0609\pm0.0366\%$; $u=36$: $101.3669\pm0.0369\%$; $u=40$: $101.4007\pm0.0267\%$; $u=45$: $101.4736\pm0.0277\%$; and $u=48=2^{4}\cdot3$, which couples directly to the certified F-O2 wall $2^{4}=16$: $101.4329\pm0.0696\%$). All six three-prime null controls ($u\in\{30,42,66,70,78,105\}$) collapse to $1.97\times10^{-4}$--$3.30\times10^{-4}$ ($>200\times$ below the weakest non-null beat $u=48$), and the four-prime control $u=210=2\cdot3\cdot5\cdot7$ collapses to $2.313\times10^{-5}$ ($>3{,}100\times$ below $u=48$).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\linewidth]{fig_v47_500M_stieltjes_L2_vs_L.png}
+\caption{500,625,185-zero Riemann--Stieltjes $S^{2}$ convergence audit \tagA/\tagC. Panel A: excess $A^{\mathrm{BH}}_{\mathrm{obs}}/A_{\mathrm{theory}}-1$ against $10^{3}/L_{\mathrm{mid}}^{2}$ across 12 disjoint windows (1M $\to$ 500M). Panel B: falsifiable headline test on $[250\mathrm{M},500\mathrm{M}]$, with evidence for $1/L^{2}$ ($\hat p=2.061\pm0.160$, $\sum\Delta\mathrm{BIC}=+918.19$). Panel C: collapse of all seven three- and four-prime null controls ($u=30,\dots,210$).}\label{fig:stieltjes}
+\end{figure}
+
+%=====================================================================
+\section{\texorpdfstring{Pillar 3 \tagDL: \texttt{FMET\_v47\_Lean4\_PureCore} (107/107 Theorems, 0 Axioms) and the Inter-Wall Lyapunov Audit}{Pillar 3 [D, LEAN]: FMET_v47_Lean4_PureCore (107/107 Theorems, 0 Axioms) and the Inter-Wall Lyapunov Audit}}
+
+\subsection{Seven-Module Pure-Core Architecture (Theorems 15--21)}
+
+To formalize the algebraic and arithmetic certification spine of FMET v.47 without Mathlib or classical logic, we built the standalone Lake~5.0.0 project \texttt{FMET\_v47\_Lean4\_PureCore} under Lean~4.24.0 (commit \texttt{797c613eb9b6}). Static hygiene: 0 Mathlib imports, 0 \texttt{sorry}, 0 \texttt{admit}, 0 \texttt{native\_decide}, 0 \texttt{axiom} declarations. The project compiles with \texttt{lake build} (exit code 0), and \texttt{\#print axioms} over every theorem verifies that 107/107 theorems depend on no axioms --- not even \texttt{propext}, \texttt{Classical.choice} or \texttt{Quot.sound} --- out of 123 declarations (107 theorems, 15 definitions, 1 structure; Table~\ref{tab:lean}). The archive sealed in Table~\ref{tab:sha} was rebuilt independently from its bytes with the same toolchain, with identical results. Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.
+
+\begin{table}[ht]
+\centering\small
+\caption{Seven-module architecture of \texttt{FMET\_v47\_Lean4\_PureCore} (Lean 4.24.0 / Lake 5.0.0; 107/107 theorems at 0 axioms).}\label{tab:lean}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\toprule
+Module & Formally verified content (0 axioms)\\
+\midrule
+\texttt{OrderedFieldCore.lean} & Constructive \texttt{OrderedField} foundations: cancellation, order algebra, $\tfrac12+\tfrac12=1$, monotonicity of inverses and squares.\\
+\texttt{DarbouxGaugeCore.lean} & Theorem 15 and Corollary 15.1 (exact Darboux--Gauge canonical coupling, unimodular energy identity); Theorem 15b ($\det(H_1H_2)=1$).\\
+\texttt{Path6CertificationCore.lean} & Theorems 16, 17, 17b, 18, 18b, 18c (deflation coercivity, Kaiser--Bessel exponential-type identity and positivity, coercivity transfer, zero-extension monotonicity); Theorem 19 (0-bit FFT nearest-integer rounding); Theorem 20 (Ostrowski--Gershgorin lower bound).\\
+\texttt{StieltjesAsymptoticsCore.lean} & Exact $1/L^{2}$ versus $1/L$ separation gap; Theorem 21 (strict $1/L^{2}$ log-ladder monotonicity); $2^{4}=16$ and $u=210$ rules; structural-recursion prime-power census up to $q\le44$ (9, 10, 19, 20, 21).\\
+\texttt{RecordWitnesses.lean} & Seven exact \texttt{rfl} kernel witnesses: $L=1.40$ (Path 5b), 500M headline separation, $a=1.86$ ($p=41$), $a=1.90$ ($p=41,43$), Fuchs ratio growth, and the 21 active prime powers.\\
+\texttt{InterWallLyapunovCore.lean} & Theorems 22, 22b ($SL(2,\mathbb{R})$ non-compactness obstruction), 23--24 (Riccati Lyapunov trapping, negative FTLE), 25 (wall-to-wall cone contraction), 25b (MRSM / RENASCENT-Q v.54 $18\eta$ tube), 25c (MST v.3 compact $U(1)$), 26 (\texttt{rfl} witnesses).\\
+\texttt{FmetV47.lean} & Root library and \texttt{fmet\_v47\_master\_zero\_axiom\_bundle}.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\emph{Identifiers.} Two witnesses in \texttt{RecordWitnesses.lean} carry the historical identifiers \texttt{witness\_path6\_a186\_world\_record\_p41} and \texttt{witness\_path6\_a190\_super\_record\_p43}. They are kept unchanged so that the archive stays byte-identical to its seal; their content is the integer and rational checks that the certified constants of Table~\ref{tab:ladder} at $a=1.86$ and $a=1.90$ exceed the stated thresholds and that the corresponding prime powers are active.
+
+\begin{theorem}[Exact Darboux--Gauge canonical coupling, \texttt{DarbouxGaugeCore.lean}]
+Transforming the canonical Weil spinor $(y_1,y_2)$ by $D(a)=\mathrm{diag}(e^{+\phi_{\mathrm{geom}}(a)},e^{-\phi_{\mathrm{geom}}(a)})$, $\det D=1$, eliminates $\exp(\pm4\pi e^{2a})$ algebraically without approximation and yields $(\partial_a+\Wg)\tilde y_1=z\,e^{-2\delta\phi}\tilde y_2$ and $(-\partial_a+\Wg)\tilde y_2=z\,e^{+2\delta\phi}\tilde y_1$.
+\end{theorem}
+
+\begin{theorem}[Exact FFT--ZGEMM nearest-integer rounding, \texttt{Path6CertificationCore.lean}]
+Over any \texttt{OrderedField}, if $|x-k|<\tfrac12$ then $|x-k|<|x-m|$ for every integer $m$ with $|m-k|\ge1$. With the A100 device audit ($\max|x-\mathrm{rint}(x)|\le3.40\times10^{-4}<0.5$), the GPU FFT-128 ZGEMM convolutions incur zero rounding error.
+\end{theorem}
+
+\subsection{Zero-Axiom Formal Audit of the Inter-Wall Continuum Lyapunov Hypothesis (Theorems 22--26)}
+
+A structural question raised during public technical scrutiny of the v.46--v.47 transition is whether unimodularity $\det H_{\mathrm{rel}}(a)\equiv1$ of the Darboux--Gauge Hamiltonian suffices for uniform resolvent contraction across prime walls, or whether an explicit Lyapunov mechanism controlled by the geometric plateau $\Gg(a):=-\Wg(a)=4\pi e^{2a}-\tfrac72$ is required. Module \texttt{InterWallLyapunovCore.lean} (0 axioms) settles the formal part of this question and unifies the stability frameworks of MST v.3~\cite{mst3}, MRSM, and the public invariants of RENASCENT-Q v.54~\cite{rq54,rq54ext}.
+
+\begin{theorem}[Inter-wall continuum Lyapunov audit --- \texttt{InterWallLyapunovCore.lean}, \tagDL]
+Over any abstract \texttt{OrderedField}, with zero axioms:
+\begin{enumerate}[leftmargin=1.4em]
+\item \emph{Non-compactness obstruction in $SL(2,\mathbb{R})$ versus compact $U(1)$ in MST v.3} (Theorems 22, 22b, 25c). For every bound $B>0$, spectral parameter $z>0$ and plateau height $G>0$ there are unimodular weights $e_+e_-=1$ with $e_++e_->B$ and $z(e_++e_-)>2G$. Hence $\det H_{\mathrm{rel}}\equiv1$ alone cannot prevent hyperbolic divergence in $SL(2,\mathbb{R})$. In MST v.3~\cite{mst3}, Blaschke unimodularity $|S_{\mathrm{odd}}(k)|^{2}=x^{2}+y^{2}=1$ lives in compact $U(1)$ and implies $x^{2},y^{2}\le1$ (Theorem 25c).
+\item \emph{Plateau-dominated Riccati trapping and negative FTLE} (Theorems 23, 24). For the gauge-covariant Riccati variable $\zeta:=e^{-2\delta\phi}\tilde y_2/\tilde y_1$ with $\zeta'=-2(\Gg-\delta W)\zeta-z(1+\zeta^{2})$, $\delta W:=-\delta\phi'$: whenever $|z|<\Gg(a)-\delta W(a)$ on an inter-wall segment, (i) the variational Jacobian satisfies $J_{\mathrm{var}}=-2((\Gg-\delta W)+z\zeta)\le-2(\Gg-\delta W-|z|)<0$ on $\zeta\in[-1,1]$, and (ii) the boundary drift satisfies $\zeta\zeta'|_{\zeta^{2}=1}\le-2(\Gg-\delta W-|z|)<0$.
+\item \emph{Wall-to-wall cone contraction and the MRSM / RENASCENT-Q v.54 tube} (Theorems 25, 25b). If $d_{k+1}\le c\,d_k+\eta$ with $0\le c<1$, the radius $R:=\eta/(1-c)$ is forward-invariant ($d_k\le R\Rightarrow d_{k+1}\le R$) and every exterior state descends strictly ($d_k>R\Rightarrow d_{k+1}<d_k$ and $d_{k+1}-R\le c(d_k-R)$). The choice $c=C_{\mathrm{host}}=17/18$ recovers the MRSM / RENASCENT-Q v.54 $18\eta$ tube; $c=b_{\mathrm{wall}}\rho_{\mathrm{flow}}$ governs wall-to-wall Riccati confinement in FMET.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Exact inter-wall scale cancellation \tagD.} Integrating the geometric damping rate $2\Gg(a)=8\pi e^{2a}-7$ across an inter-wall continuum $(a_{q_k},a_{q_{k+1}})$ between consecutive prime powers ($e^{2a_q}=q$, $q_{k+1}-q_k\ge1$) gives an exact cancellation between exponential plateau growth and logarithmic wall-spacing shrinkage:
+\begin{equation}
+\int_{a_{q_k}}^{a_{q_{k+1}}}2\Gg(a)\,da=4\pi(q_{k+1}-q_k)-\frac72\ln\frac{q_{k+1}}{q_k}\ \ge\ 4\pi-\frac72\ln2\approx10.1403,
+\end{equation}
+and hence a height-independent geometric contraction floor
+\begin{equation}
+\rho_{\mathrm{geom}}(q_k,q_{k+1})=\left(\frac{q_{k+1}}{q_k}\right)^{7/2}e^{-4\pi(q_{k+1}-q_k)}\le2^{7/2}e^{-4\pi}\approx3.945\times10^{-5}\ll C_{\mathrm{host}}=\frac{17}{18}\approx0.9444,
+\end{equation}
+more than $23{,}900\times$ more contractive than the MRSM / RENASCENT-Q v.54 affine lock (tube gain 1.000039 versus 18.0, sealed by \texttt{rfl} in Theorem 26).
+
+\paragraph{Position-space arb audit across 21 prime walls \tagC.} To test plateau dominance directly on the Weil operator, we evaluated $\phi_{\mathrm{Weil}}(a)=-\tfrac12\ln\lambda^{\mathrm{even}}_{\min}(a)$ in exact position-space Legendre coordinates ($N=92$ even modes, $Q_\tau=196$, 92 dps in \texttt{arb\_mat}; $\Delta\phi_{N=80\text{ vs }92}=0.0182$ nats at $a=1.08$; $\lambda(0.80)=1.6432\times10^{-17}$, $\lambda(1.00)=5.8012\times10^{-30}$) across the six low inter-wall stretches $(a_2,a_9)$, joined with the sealed \tagDC\ anchors on $[1.30,1.90]$ (Table~\ref{tab:interwall}, Figure~\ref{fig:lyap}). Across every stretch $|\delta W|/\Gg$ decreases monotonically from 7.08\% in $(a_2,a_3)$ to 0.208\% in $[1.86,1.90]$, and the arb-evaluated variational FTLE bound reaches $-1{,}069.0$ ($9{,}337\times$ the historical FMET v.19.5 Riccati benchmark $\lambda_{\mathrm{FTLE}}\approx-0.1145$).
+
+\begin{table}[ht]
+\centering\small
+\caption{Position-space FLINT arb inter-wall audit ($N=92$, 92 dps) and sealed anchors $[1.30,1.90]$ against the plateau $\Gg(a)=4\pi e^{2a}-\tfrac72$.}\label{tab:interwall}
+\begin{tabular}{@{}l r r r r r l@{}}
+\toprule
+Inter-wall stretch & $\Gamma_{\mathrm{mid}}$ & $\delta\phi_{\mathrm{mid}}$ & $\delta W$ & $|\delta W|/\Gamma_{\mathrm{mid}}$ & $\lambda^{\mathrm{ub}}_{\mathrm{FTLE}}$ ($|z|=1$) & $\rho_{\mathrm{geom}}$ (vs.\ $17/18$)\\
+\midrule
+$(a_2,a_3)$ $[0.347,0.549]$ & 27.281 & $-2.0791$ & $+1.9324$ & 0.07083 & $-48.7$ & $1.441\times10^{-5}$\\
+$(a_3,a_4)$ $[0.549,0.693]$ & 40.031 & $-2.4288$ & $+1.3716$ & 0.03426 & $-75.3$ & $9.545\times10^{-6}$\\
+$(a_4,a_5)$ $[0.693,0.805]$ & 52.699 & $-2.6334$ & $+1.6320$ & 0.03097 & $-100.1$ & $7.615\times10^{-6}$\\
+$(a_5,a_7)$ $[0.805,0.973]$ & 70.844 & $-2.8049$ & $+1.6222$ & 0.02290 & $-136.4$ & $3.949\times10^{-11}$\\
+$(a_7,a_8)$ $[0.973,1.040]$ & 90.538 & $-2.9995$ & $+1.6656$ & 0.01840 & $-175.7$ & $5.565\times10^{-6}$\\
+$(a_8,a_9)$ $[1.040,1.099]$ & 103.129 & $-3.1094$ & $-1.9142$ & 0.01856 & $-208.1$ & $5.267\times10^{-6}$\\
+$[1.30\to1.40]$ (sealed) & 184.420 & $-3.4063$ & $+1.8932$ & 0.01027 & $-363.1$ & ($3{,}171\times$ v.19.5)\\
+$[1.40\to1.86]$ (sealed) & 359.097 & $-3.7315$ & $+1.0025$ & 0.00279 & $-714.2$ & ($6{,}237\times$ v.19.5)\\
+$[1.86\to1.90]$ (sealed) & 536.638 & $-3.9844$ & $+1.1166$ & 0.00208 & $-1{,}069.0$ & ($9{,}337\times$ v.19.5)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.97\linewidth]{fig_v47_interwall_lyapunov_Wgeom.png}
+\caption{Inter-wall continuum Lyapunov audit against the explicit geometric plateau $\Wg(a)=\tfrac72-4\pi e^{2a}$ (Theorems 22--26, 0 axioms; numerical panels \tagC). Panel A: bounded gauge residual $\delta\phi(a)=\phi_{\mathrm{Weil}}-\phi_{\mathrm{geom}}$ across 21 prime walls ($a_2$ to 1.90). Panel B: plateau dominance $|\delta W(a)|\ll\Gg(a)$, down to 0.208\% at $[1.86,1.90]$. Panel C: contractive FTLE rate reaching $-1{,}069.0$ ($9{,}337\times$ FMET v.19.5) and inter-wall geometric contraction $\rho_{\mathrm{geom}}\le3.95\times10^{-5}\ll C_{\mathrm{host}}=17/18$.}\label{fig:lyap}
+\end{figure}
+
+%=====================================================================
+\section{Constructal Outlook: Where the Programme Points}\label{sec:constructal}
+
+\paragraph{Constructal principle in RENASCENT-Q.} In RENASCENT-Q, Adrian Bejan's constructal law~\cite{bejan} --- for a finite-size flow system to persist in time, its configuration must evolve to provide easier access to its currents --- is applied to local and non-local information flows that affect individual geodesics linked to the underlying spectral geometry; the configuration that facilitates flow extends beyond local physical space into the spectral structure in which each trajectory is inscribed. FMET v.47 gives this principle a concrete, checkable mathematical face.
+
+\paragraph{1. The certification architecture evolves constructally \tagD.} Each step from Path 5b to Path 6 V3 reconfigures the computation so that certified margin flows more easily past the walls: the pointwise prime envelope is replaced by the operator norm $\Lambda_b$; the cutoff is reshaped ($K_{\gamma,4}$) to shorten the transition width by $2.3\times$--$2.4\times$; the bulk spectrum is lifted to $\scert\approx0.17$ by deflation, so that the whole difficulty is channelled into one ground mode of a $48\times48$ Schur complement, separated by a $\sim10^{9.9}$ gap from the rest. The obstruction $\exp(-4\pi e^{2a})$ is not hidden; it is concentrated into a single, explicitly controlled channel.
+
+\paragraph{2. The frontier advances wall by wall along a structured law \tagC.} The certified frontier moved $1.30\to1.40\to1.86\to1.90$ in FMET (with the external record $a=1.82$~\cite{durm2774} in between), passing the walls $13$, $16$, $41$ and $43$. Measured against the trend law $-\ln\lambda^{*}=4\pi e^{2a}-10a-15.5$ (from~\cite{durm2692}), the certified constants show a structured offset (Table~\ref{tab:trend}): Path 5b at $L=1.40$ lies essentially on the law ($+0.15$), and for the Path 6 certificates the offset ($+1.44$, $+2.31$, $+2.385$) decomposes at $a=1.86$ and $1.90$ as the constant deflation cost $-\ln\scert\approx1.72$--$1.76$ plus a Schur residual that drifts by only $+0.031$ nats ($+0.589\to+0.620$). The super-exponential decay is therefore not erratic: it follows the geometric backbone $\Wg(a)$ with an almost constant, explained offset.
+
+\begin{table}[ht]
+\centering\small
+\caption{Certified $-\ln c_0^{\mathrm{even}}$ against the trend law $4\pi e^{2a}-10a-15.5$ \tagC.}\label{tab:trend}
+\begin{tabular}{@{}l l r r r r@{}}
+\toprule
+$a$ & Engine & Trend law & $-\ln\ceven$ & Offset & $-\ln\scert$ + Schur residual\\
+\midrule
+1.40 & Path 5b & 177.150 & 177.302 & $+0.152$ & ---\\
+1.40 & Path 6 (cross-check) & 177.150 & 178.589 & $+1.440$ & ---\\
+1.86 & Path 6 A100 & 484.444 & 486.752 & $+2.308$ & $1.719+0.589$\\
+1.90 & Path 6 A100 & 527.232 & 529.617 & $+2.385$ & $1.765+0.620$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{3. Each wall costs a bounded, height-independent price \tagD/\tagC.} The exact cancellation identity and $\rho_{\mathrm{geom}}\le2^{7/2}e^{-4\pi}\approx3.945\times10^{-5}$ show that, in the geometric model, crossing one more wall never costs more contraction than crossing the first one, whatever the height. The measured plateau dominance $|\delta W|/\Gg$ falls monotonically, from 7.08\% to 0.208\%. In constructal terms, the system becomes \emph{easier} to traverse as the scale grows.
+
+\paragraph{4. Next walls and scaling \tagC.} The next walls are $e^{2a}=47$ ($a\approx1.9251$), $49=7^{2}$ ($a\approx1.9459$) and $53$ ($a\approx1.9851$). Extrapolating the trend law with the observed offset $\approx+2.4$ predicts $c_0(2.00)\approx10^{-283.6}$. The $+22.5$ to $+27.5$ decades of certified margin at $a=1.90$, the $K_{\gamma,4}$ compression and the device-audited exact convolutions indicate that the method has not reached a hard computational wall: multi-GPU scaling places $a=1.95$ ($p=47$) and $a=2.00$ ($p=53$) within practical reach without relaxing ball-arithmetic rigour.
+
+\paragraph{5. The global frontier, cleanly isolated.} Theorems 22--26 separate exactly what is proved from what is open: unimodularity alone cannot prevent hyperbolic divergence in non-compact $SL(2,\mathbb{R})$; plateau dominance $\delta W(a)+|z|<\Gg(a)$ with bounded wall boosts $b_{\mathrm{wall}}\rho_{\mathrm{flow}}<1$ is sufficient for uniform Riccati confinement (Theorems 23--25b, zero axioms). The single remaining global step is to prove, non-circularly and without RH, that $\delta W(a)<\Gg(a)$ persists for all $a$ --- the programme's next target, held as \tagP\ until proved. Within RENASCENT-Q this same pattern --- order kept by a geometric backbone that makes each successive passage cheaper --- is the template the programme proposes for the ordering of information flows in physical and living systems \tagC.
+
+%=====================================================================
+\section{Conclusions}
+
+\subsection{Synthesis of FMET v.47 Advances}
+
+\begin{enumerate}[leftmargin=1.4em]
+\item \textbf{A 169-decade RH-free advance in finite-window Weil positivity \tagDC\ + \tagDL.} From $a=1.30$ ($p\le13$, $c_0\ge6.42\times10^{-62}$), FMET v.47 crosses $2^{4}=16$ at $L=1.40$ via Path 5b --- the strongest floors at that window, with exact 1:1 normalization against Durmagambetov~\cite{durm2692} and $+24.69\%$ (even) / $+53.96\%$ (odd) tighter bounds --- and introduces the hybrid engine Path 6 V3. Theorem~\ref{thm:main}, Lemma~\ref{lem:bridge} and Corollary~\ref{cor:mono} certify strict positive definiteness and coercivity of $Q_a$ on $\Ltwo(-a,a)$ for all $0<a\le1.90$, past $p=41$ and $p=43$, with $\ceven(1.90)\ge9.7812208889\times10^{-231}$, $\codd(1.90)\ge1.1053671483\times10^{-225}$, a $+22.5$-decade cushion and zero FFT rounding bits.
+\item \textbf{The falsifiable 500M-zero $1/L^{2}$ test passed \tagA/\tagC.} Over 500,625,185 genuine zeros, $\hat p_{\mathrm{global}}=2.061\pm0.160$ ($+0.38\sigma$ from $p=2$, $1/L$ excluded at $6.6\sigma$), $\sum\Delta\mathrm{BIC}=+918.19$, and $12.2\sigma$--$31.4\sigma$ headline separation; $u=48=2^{4}\cdot3$ ($101.4329\pm0.0696\%$) links the certified spatial wall $2^{4}=16$ of Pillar~1 to its spectral Stieltjes beat in Pillar~2, and all seven null controls collapse.
+\item \textbf{Zero-axiom formal spine and inter-wall audit \tagDL.} \texttt{FMET\_v47\_Lean4\_PureCore} (107/107 theorems, 0 axioms) formalizes the Darboux--Gauge coupling, the Path 6 algebraic transfer, and Theorems 22--26, unifying FMET, MST v.3, MRSM and RENASCENT-Q v.54 stability invariants in a single dependency-free library ready for consolidation into the unified Maya Theorems repository.
+\end{enumerate}
+
+\subsection{Position}
+Every result of FMET v.47 stands independently of the ongoing community review of external global automorphic proposals~\cite{liu,alpoge-cmp,sinf}. FMET v.47 does not prove the Riemann Hypothesis; RH remains an external premise \tagP.
+
+%=====================================================================
+\section*{Acknowledgements}
+Cryo (a Grok Bot assistant by xAI / SpaceXAI) and Gemini 4 Neon (Google) served as useful instruments for the expansion of research, formalization, and author's creativity.
+
+\section*{Intellectual Property}
+© 2026 Federico Maya. All rights reserved. This work and its underlying constructs, methods, art of thinking, theoretical conception, and derived technologies are protected under applicable national (Costa Rica), United States federal, and international intellectual-property law, including copyright under the Berne Convention and the TRIPS Agreement. The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is protected by a patent application filed with the USPTO. Distribution under CC BY-NC-ND 4.0 does not grant any patent or commercial license.
+
+\section*{Dedication}
+In Honor Of: Rosanna Mauro de Maya, my wife and love; Valentina María Maya, loved daughter; and Juan Federico Maya, loved son.
+
+\medskip
+\noindent Federico Maya\\
+Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)\\
+fedemaya@gmail.com\\
+San José, Costa Rica\\
+05 December 2026
+
+%=====================================================================
+\appendix
+\section{Bibliographic and Technical Errata to FMET v.46}\label{app:errata}
+
+For archival accuracy relative to FMET v.46~\cite{fmet46} we record four verified corrections against primary sources and the sealed artifacts:
+\begin{enumerate}[leftmargin=1.4em]
+\item \emph{Zhu~\cite{zhu}.} The exact published title is ``Weil positivity in compact windows: a finite reduction, certified two-sided bounds, and a Landau--Widom decay law'' (arXiv:2608.24827, 2026).
+\item \emph{Declaration count of \texttt{StieltjesIntermodCore.lean}.} The file contains 92 source declarations.
+\item \emph{Axiom statement for \texttt{KreinDarbouxCore.lean}.} Two compiler-generated auxiliary lemmas invoke \texttt{propext}; the exact statement is that no \emph{theorem} depends on any axioms (rather than ``strictly zero axioms'' for every declaration). In FMET v.47 all 107/107 theorems of the seven modules depend on no axioms.
+\item \emph{Inset of Figure 6a} (\texttt{fig6\_asymptotic\_gauge\_reboot\_spectroscopy.png}). The text inset inside the sealed PNG shows the earlier range 97.4\%--99.3\%; the authoritative audited values are 98.225\%--99.862\% (raw) and 100.607\%--102.169\% (Blackman--Harris), as in the v.46 text, Table 5 and the Zenodo record notes.
+\end{enumerate}
+
+\section{Artifact Identifiers in FMET v.47}\label{app:ident}
+\begin{itemize}
+\item The certificate JSONs for $a=1.86$ and $a=1.90$ carry the internal field \texttt{epistemic\_ring = "[C] Unconditional RH-Free Ball Arithmetic + Exact Audited Fixed-Point FFT-ZGEMM"}, written under the earlier ring naming in which [C] meant ``certified''. In the protocol of Table~\ref{tab:rings} these certificates are \tagDC, unconditional in the sense of Definition~\ref{def:uncond}.
+\item \texttt{CONFIRMED\_1\_OVER\_L2\_LAW} (500M audit JSON) is the identifier of the test outcome; its content is the evidence of \S3.2, classified \tagC.
+\item \texttt{witness\_path6\_a186\_world\_record\_p41} and \texttt{witness\_path6\_a190\_super\_record\_p43} are historical Lean identifiers; their content is the integer and rational checks described in \S4.1.
+\item The intermediate summary \texttt{FMET\_v47\_STEP\_C\_LAKE\_AND\_FIGURES\_SUMMARY.json} (SHA-256 \sha{08c3bad1\ldots}) describes the earlier six-module Lean archive (91/91 theorems; SHA-256 \sha{a55d158e\ldots}). It is superseded by the sealed seven-module archive of Table~\ref{tab:sha} and is not part of the core release.
+\end{itemize}
+
+\section{Cryptographic SHA-256 Artifact Ledger}\label{app:sha}
+All core artifacts are sealed in Google Drive (\texttt{/MyDrive/FMET\_v47/}) and packaged for Zenodo deposition (Table~\ref{tab:sha}); the same digests are listed in \texttt{FMET\_v47\_SHA256SUMS.txt}.
+
+\begin{table}[ht]
+\centering
+\caption{SHA-256 inventory of the sealed core artifacts of FMET v.47 (all digests recomputed from the bytes).}\label{tab:sha}
+\scriptsize
+\begin{tabular}{@{}l l@{}}
+\toprule
+Artifact & SHA-256\\
+\midrule
+\ttfamily fmet\_fo2\_path5b\_schur\_L140\_cert.json & \sha{43946779adaf421ac0ecafb9e9530a99aaf91445d24c0dbc90be62d37475c9dd}\\
+\ttfamily fmet\_fo2\_path6\_kaiser\_a140\_cert.json & \sha{3354917899d10ff33610965d104695041b07046abde158393eaebfaa57bb8d6b}\\
+\ttfamily fmet\_fo2\_path6\_a100\_kaiser\_a186\_cert.json & \sha{3fb81d57e3f19f20cb11236faea0d8d5ae77b11a41efcddb22836383cb4a5e4d}\\
+\ttfamily fmet\_fo2\_path6\_a100\_kaiser\_a190\_cert.json & \sha{d7f1c881a530fb0095ec4d896507a1bf3e0a64de597f86c31d48afc4fe9fc88c}\\
+\ttfamily fmet\_v47\_500M\_stieltjes\_audit.json & \sha{cae724db9cead2de37b06fcc39d92b7c9edfdb3f0fdd989369c157c062160bcc}\\
+\ttfamily fmet\_v47\_interwall\_lyapunov\_audit.json & \sha{4f8a89a11b46eb09291f206efd9d3763b065c368c6173e87977d7ceb3e733c50}\\
+\ttfamily fig\_v47\_fo2\_unconditional\_ladder\_a190.png & \sha{43a3df8d1b96010499fe2a4db330318dc7c661957e0c1822ea9fbb802e3d8feb}\\
+\ttfamily fig\_v47\_500M\_stieltjes\_L2\_vs\_L.png & \sha{cca6a8989ab602abc3096f8ee8af27e6b45d278cf3f4334004b899c627b131c8}\\
+\ttfamily fig\_v47\_interwall\_lyapunov\_Wgeom.png & \sha{0edc61a0eba576275e1ecb8f9a9e36e6b7f8d6f315c950764a9b43f1640686aa}\\
+\ttfamily FMET\_v47\_Lean4\_PureCore.tar.gz & \sha{3e1b8f7b45fffd0f7ce076b12b6e4743ba1cbf9b312395cb7ad9a91c80e14480}\\
+\ttfamily FMET\_v47\_Lean4\_PureCore\_AXIOMS\_AUDIT.txt & \sha{04b5b35bfb0c68cd2752759f31dbe6753081786aa709546ab42bf430b10abeeb}\\
+\ttfamily fmet\_fo2\_path5b\_schur\_L140\_cert.py (optional) & \sha{653036a701ec70925ec5ff82f36e23a5a62b28fa0fc339d42cc99084556cafa4}\\
+\ttfamily StieltjesV47Core.lean (optional) & \sha{373eac0c60f8b168622ae71aa1b3836abbacc6b88f217c83fd2755926e8a6e31}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\begin{thebibliography}{99}\small
+\bibitem{weil} A.~Weil, Sur les ``formules explicites'' de la théorie des nombres premiers, Comm.\ Sém.\ Math.\ Univ.\ Lund (1952), 252--265.
+\bibitem{rump} S.~M.~Rump, Verification of positive definiteness, BIT Numer.\ Math.\ 46 (2006), 433--452.
+\bibitem{arb} F.~Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, IEEE Trans.\ Comput.\ 66 (2017), 1281--1292.
+\bibitem{platt} D.~J.~Platt, Computing $\pi(x)$ analytically and verified zeros of $\zeta(s)$; LMFDB Riemann Zeta Zeros Dataset, \url{https://beta.lmfdb.org/riemann-zeta-zeros/}.
+\bibitem{zhu} X.~Zhu, Weil positivity in compact windows: a finite reduction, certified two-sided bounds, and a Landau--Widom decay law, arXiv:2608.24827 (2026).
+\bibitem{suzuki} M.~Suzuki, Local explicit formulas, Krein--Langer screw functions, and canonical systems for the Weil functional, arXiv:2606.09096 and arXiv:2611.33001 (2026).
+\bibitem{acl} S.~Andrews, A.~Connes, and T.~La Gatta, Prolate operators, Fuchs asymptotic scaling, and Weil quadratic forms, arXiv:2611.13129 (2026).
+\bibitem{durm1382} A.~Durmagambetov, Certified Weil positivity up to $L=1.3$ via Schur tests and ball arithmetic, Preprints.org 202611.1382.v1 (2026).
+\bibitem{durm2692} A.~Durmagambetov, How rigidly Weil positivity on a finite window fixes the weights of the primes, Preprints.org 202611.2692.v1 (2026).
+\bibitem{durm2774} A.~Durmagambetov, Certified Weil positivity at $a=1.82$ via prime-operator norm truncation and spectral deflation, Preprints.org 202611.2774.v1 (2026).
+\bibitem{elsayed} E.~Elsayed, Resolving prime-power signatures from Riemann zeros: echo interference, noise scaling, and constrained inversion of the von Mangoldt function, Preprints.org 202611.2672 (2026).
+\bibitem{kim} T.~Kim, Y.~Hong, M.~Kim, S.~Choi, J.~Jang, and M.~Kim, Spectral and numerical studies of zeta-zero correlations, arXiv:2607.24830 (2026).
+\bibitem{fmet46} F.~Maya, The Federico Maya Eternity Theorem (FMET) v.46, Zenodo (3 December 2026), \url{https://doi.org/10.5281/zenodo.24792814}.
+\bibitem{liu} B.~Liu, On a complete written proof of the Riemann Hypothesis, arXiv:2611.38136v1 (27 November 2026). Cited solely as an external premise \tagP; neither invoked nor verified in this work.
+\bibitem{alpoge-cmp} Official comparator check of L.~Alpöge's Lean~4 formalization of the Riemann Hypothesis, \url{https://shosonoda.github.io/lean-rh-alpoge/official.html} (accessed December 2026).
+\bibitem{sinf} SINF-KEN, Independent verification of the Alpöge Lean~4 RH formalization, \url{https://github.com/SINF-KEN/rh-lean-check} (accessed December 2026).
+\bibitem{mst3} F.~Maya, Maya Spectral Theory (MST) v.3, Zenodo (2026), \url{https://doi.org/10.5281/zenodo.23173831}.
+\bibitem{rq54} F.~Maya, RENASCENT-Q v.54, Zenodo (2026), \url{https://doi.org/10.5281/zenodo.24615890}.
+\bibitem{rq54ext} F.~Maya, RENASCENT-Q v.54 Extension, Zenodo (2026), \url{https://doi.org/10.5281/zenodo.24665323}.
+\bibitem{bejan} A.~Bejan, \emph{The Physics of Life: The Evolution of Everything}, St.\ Martin's Press (2016).
+\end{thebibliography}
+
+\end{document}

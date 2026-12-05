@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-04",
-  "as_of_label_es": "4 dic 2026",
-  "as_of_label_en": "4 Dec 2026",
+  "as_of": "2026-12-05",
+  "as_of_label_es": "5 dic 2026",
+  "as_of_label_en": "5 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -10,12 +10,14 @@
   "publications_page": "https://federicomaya.com/publications.html",
   "current_editions": [
     {
-      "short_title": "The Federico Maya Eternity Theorem (FMET) v.46",
-      "doi": "10.5281/zenodo.24792814",
-      "url": "https://doi.org/10.5281/zenodo.24792814",
-      "date": "2026-12-03",
-      "date_es": "3 dic 2026",
-      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868)."
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.47",
+      "title": "The Federico Maya Eternity Theorem v.47 (FMET v.47): Unconditional (RH-Free) Certified Weil Positivity Past the Prime Walls 2^4 = 16, p = 41, and p = 43 (a = 1.90), 500,625,185-Zero Riemann--Stieltjes 1/L^2 Evidence, and 107/107 Zero-Axiom Lean 4.24.0 Pure-Core Theorems",
+      "doi": "10.5281/zenodo.24868992",
+      "url": "https://doi.org/10.5281/zenodo.24868992",
+      "date": "2026-12-05",
+      "date_es": "5 dic 2026",
+      "license": "CC-BY-NC-ND-4.0",
+      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868); new version of FMET v.46 (10.5281/zenodo.24792814)."
     },
     {
       "short_title": "RENASCENT-Q Theory v.54 Extension",
@@ -50,18 +52,63 @@
       "role": "Current edition of Maya Theorems, as listed on federicomaya.com/publications.html."
     }
   ],
-  "lean": {
-    "StieltjesIntermodCore": {
-      "declarations": 92,
-      "axioms": 0
+  "key_results_fmet_v47": {
+    "weil_positivity": {
+      "tag": "[D, CA]",
+      "description": "RH-free certified Weil positivity in both parities at a = 1.90, beyond the previously published frontier a ≤ 1.82, past the prime walls 2^4 = 16, p = 41 and p = 43.",
+      "c0_even": ">= 9.7812208889e-231",
+      "c0_odd": ">= 1.1053671483e-225",
+      "a": 1.9
     },
-    "KreinDarbouxCore": "ningún teorema depende de axiomas / no theorem depends on axioms",
+    "path_5b": {
+      "tag": "[D, CA]",
+      "description": "Path 5b remains the strongest certified floor at L = 1.40.",
+      "L": 1.4
+    },
+    "stieltjes_1_over_L2": {
+      "tag": "[C]",
+      "description": "Evidence from 500,625,185 zeros of zeta supporting the Riemann-Stieltjes 1/L^2 law.",
+      "n_zeros": 500625185,
+      "p": "2.061 ± 0.160"
+    },
+    "lean_pure_core": {
+      "tag": "[D, LEAN]",
+      "name": "FMET_v47_Lean4_PureCore",
+      "lean_version": "4.24.0",
+      "theorems": 107,
+      "axioms": 0,
+      "declarations": 123
+    },
+    "scope": "The work certifies a finite window; it is not a proof of the Riemann Hypothesis, which remains an external premise [P]."
+  },
+  "fmet_v47_artifacts": {
+    "github": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47",
+    "zenodo": "https://doi.org/10.5281/zenodo.24868992",
+    "license": "CC-BY-NC-ND-4.0"
+  },
+  "lean": {
+    "FMET_v47_Lean4_PureCore": {
+      "lean_version": "4.24.0",
+      "theorems": 107,
+      "axioms": 0,
+      "declarations": 123,
+      "definitions": 15,
+      "structures": 1,
+      "tag": "[D, LEAN]"
+    },
+    "prior_formalizations": {
+      "StieltjesIntermodCore": {
+        "declarations": 92,
+        "axioms": 0
+      },
+      "KreinDarbouxCore": "ningún teorema depende de axiomas / no theorem depends on axioms"
+    },
     "note": "Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis."
   },
   "riemann_hypothesis": {
     "status": "external premise [P]",
     "proved": false,
-    "note": "The Riemann Hypothesis is not proved in this work; it remains an external premise [P]."
+    "note": "The Riemann Hypothesis is not proved in this work; it remains an external premise [P]. The work certifies a finite window; it is not a proof of RH."
   },
   "wording": {
     "fifth_influence": "quinta influencia / fifth influence",
@@ -70,9 +117,11 @@
   "patent": "The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is protected by a patent application filed with the USPTO.",
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26",
-    "status": "superseded",
+    "status": "historical_files_superseded_current_artifacts_in_v47",
     "historical_description": "FMET v.26 Dual-Lock manuscript (DOI 10.5281/zenodo.21711669, July 2026)",
     "historical_doi": "10.5281/zenodo.21711669",
-    "replaced_by": "FMET v.46 (10.5281/zenodo.24792814)"
+    "current_artifacts": "v47/",
+    "current_artifacts_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47",
+    "replaced_by": "FMET v.47 (10.5281/zenodo.24868992)"
   }
 }

@@ -4,24 +4,27 @@ authors:
   - family-names: "Maya"
     given-names: "Federico"
     orcid: "https://orcid.org/0009-0002-3837-7543"
-title: "The Federico Maya Eternity Theorem (FMET) v.46"
-version: "v.46"
-doi: "10.5281/zenodo.24792814"
-date-released: 2026-12-03
+title: "The Federico Maya Eternity Theorem v.47 (FMET v.47)"
+version: "v.47"
+doi: "10.5281/zenodo.24868992"
+date-released: 2026-12-05
 url: "https://federicomaya.com"
 repository-code: "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26"
-license: "All rights reserved, except where a LICENSE file in this repository says otherwise"
+license: "CC-BY-NC-ND-4.0"
 abstract: >-
-  Current editions of the Federico Maya corpus as of 4 Dec 2026.
+  Current editions of the Federico Maya corpus as of 5 Dec 2026.
+  Official FMET v.47 deposit: https://doi.org/10.5281/zenodo.24868992
+  (CC BY-NC-ND 4.0); GitHub artifacts: https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47.
   This file supersedes any earlier CITATION.cff in this repository.
-  The Riemann Hypothesis is not proved here; it remains an external premise [P].
-  Lean verifies the algebraic book; it does not prove the physical hypotheses,
-  the form-identification bridge, or the Riemann Hypothesis.
+  The work certifies a finite window; it is not a proof of the Riemann
+  Hypothesis, which remains an external premise [P].
+  Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.
 keywords:
   - RENASCENT-Q
   - Federico Maya Eternity Theorem
   - FMET
   - Maya Spectral Theory
+  - Weil positivity
 references:
   - type: generic
     title: "RENASCENT-Q Theory v.54 Extension"

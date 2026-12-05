@@ -1,0 +1,55 @@
+--- cell752_a186
++++ cell753_a190
+@@ -1,4 +1,4 @@
+-#THE FEDERICO MAYA ETERNITY THEOREM (FMET) AND RENASCENT-Q THEORY ARE INTELLECTUAL PROPERTY OF MR.FEDERICO MAYA AND ALL RIGHTS ARE RESERVED. FMET v.47 by Federico Maya, San José, Costa Rica, 04/DEC/2026.
++#Federico Maya, all rights reserved; San José, Costa Rica, 04/DEC/2026; Author and creator of The FEDERICO MAYA ETERNITY THEOREM (FMET) v.47, with assistance from Gemini Neon and Grok.
+ #!/usr/bin/env python3
+ """
+ ================================================================================
+@@ -54,7 +54,7 @@
+ # ============================================================================
+ # 0. Configuración Principal (1.86 = récord p=41 | 1.90 = súper-récord p=41,43)
+ # ============================================================================
+-TARGET_A = 1.86
++TARGET_A = 1.90
+ RUN_CALIBRATION_A140_ODD = False  # Ya validada 1:1 en A100 (1.433927e-73 en 31.8s)
+ 
+ if Path("/content").exists() and not Path("/content/drive/MyDrive").exists():
+@@ -2874,9 +2874,9 @@
+     torch.cuda.empty_cache()
+ 
+     # Inicializar contexto CUDA de tamaño exacto (con k_blk=256 para max_frac_err ~ 1e-4)
+-    if GPU_VRAM_GB >= 60.0 and N_modes <= 36000:
++    if GPU_VRAM_GB >= 60.0 and N_modes <= 40000:
+         B_batch = 512
+-    elif GPU_VRAM_GB >= 32.0 and N_modes <= 36000:
++    elif GPU_VRAM_GB >= 32.0 and N_modes <= 40000:
+         B_batch = 256
+     else:
+         B_batch = 128
+@@ -3184,12 +3184,12 @@
+     1.90: {
+         "a_str": "1.90",
+         "eps_str": "0.20",
+-        "target_tau_exp": 248.0,
+-        "target_quad_exp": 246.0,
+-        "h_main_fine": 128.0,    # M_fine ~ 160,160 nodos (óptimo medido!)
++        "target_tau_exp": 262.0,   # Garantiza >14 décadas de colchón (err_fp <= 1e-245 vs c0 ~ 1e-230)
++        "target_quad_exp": 258.0,  # eps_quad_fine <= 1e-258
++        "h_main_fine": 128.0,      # M_fine ~ 170k nodos (óptimo medido!)
+         "h_main_coarse": 16.0,
+         "k_def": 48,
+-        "S_limbs": 62,     # 61*16 = 976 bits frac (~294 dps, Nfft=128)
++        "S_limbs": 62,     # 61*16 = 976 bits frac (~294 dps, 2*S-1=123 <= Nfft=128)
+         "W_full": 17,      # 16*64 = 1024 bits frac en Miller
+         "prec_bits": 1088,
+         "N_ratio": 0.745,
+@@ -3255,7 +3255,7 @@
+     )
+     Q_fine, c_fine, h_fine, eps_q_fine = auto_tune_quadrature(
+         params["Tc"], prof["h_main_fine"], params, target_err=10.0 ** (-prof["target_quad_exp"]),
+-        Q_start=128 if TARGET_A >= 1.80 else 64, Q_step=16, Q_max_lim=1280,
++        Q_start=128 if TARGET_A >= 1.80 else 64, Q_step=16, Q_max_lim=1536,
+     )
+     print(f"  Cuadratura GRUESA : Q={Q_coarse}, paneles={len(c_coarse)}, M={Q_coarse*len(c_coarse):,d}, eps_quad <= {eps_q_coarse:.3e}", flush=True)
+     print(f"  Cuadratura FINA   : Q={Q_fine}, paneles={len(c_fine)}, M={Q_fine*len(c_fine):,d}, eps_quad <= {eps_q_fine:.3e}", flush=True)
