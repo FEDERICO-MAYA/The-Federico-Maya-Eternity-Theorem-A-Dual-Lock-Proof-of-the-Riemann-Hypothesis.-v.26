@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "Please cite the current editions (December 2026), not earlier versions preserved in this repository."
+authors:
+  - family-names: "Maya"
+    given-names: "Federico"
+    orcid: "https://orcid.org/0009-0002-3837-7543"
+title: "The Federico Maya Eternity Theorem (FMET) v.46"
+version: "v.46"
+doi: "10.5281/zenodo.24792814"
+date-released: 2026-12-03
+url: "https://federicomaya.com"
+repository-code: "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26"
+license: "All rights reserved, except where a LICENSE file in this repository says otherwise"
+abstract: >-
+  Current editions of the Federico Maya corpus as of 4 Dec 2026.
+  This file supersedes any earlier CITATION.cff in this repository.
+  The Riemann Hypothesis is not proved here; it remains an external premise [P].
+  Lean verifies the algebraic book; it does not prove the physical hypotheses,
+  the form-identification bridge, or the Riemann Hypothesis.
+keywords:
+  - RENASCENT-Q
+  - Federico Maya Eternity Theorem
+  - FMET
+  - Maya Spectral Theory
+references:
+  - type: generic
+    title: "RENASCENT-Q Theory v.54 Extension"
+    doi: "10.5281/zenodo.24665323"
+    date-released: 2026-11-29
+    authors:
+      - family-names: "Maya"
+        given-names: "Federico"
+  - type: generic
+    title: "The Federico Maya Eternal Information Formula, v.11"
+    doi: "10.5281/zenodo.23174809"
+    date-released: 2026-10-05
+    authors:
+      - family-names: "Maya"
+        given-names: "Federico"
+  - type: generic
+    title: "Maya Spectral Theory, v.3"
+    doi: "10.5281/zenodo.23173831"
+    date-released: 2026-10-05
+    authors:
+      - family-names: "Maya"
+        given-names: "Federico"
+  - type: generic
+    title: "Maya Theorems, v.6, with the amendment"
+    doi: "10.5281/zenodo.23172977"
+    date-released: 2026-10-05
+    authors:
+      - family-names: "Maya"
+        given-names: "Federico"

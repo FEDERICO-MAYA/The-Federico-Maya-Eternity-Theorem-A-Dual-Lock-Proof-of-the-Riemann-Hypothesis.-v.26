@@ -1,0 +1,78 @@
+{
+  "schema": "federico-maya-current-publications/v1",
+  "as_of": "2026-12-04",
+  "as_of_label_es": "4 dic 2026",
+  "as_of_label_en": "4 Dec 2026",
+  "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
+  "name": "Federico Maya",
+  "orcid": "0009-0002-3837-7543",
+  "website": "https://federicomaya.com",
+  "publications_page": "https://federicomaya.com/publications.html",
+  "current_editions": [
+    {
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.46",
+      "doi": "10.5281/zenodo.24792814",
+      "url": "https://doi.org/10.5281/zenodo.24792814",
+      "date": "2026-12-03",
+      "date_es": "3 dic 2026",
+      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868)."
+    },
+    {
+      "short_title": "RENASCENT-Q Theory v.54 Extension",
+      "doi": "10.5281/zenodo.24665323",
+      "url": "https://doi.org/10.5281/zenodo.24665323",
+      "date": "2026-11-29",
+      "date_es": "29 nov 2026",
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551)."
+    },
+    {
+      "short_title": "The Federico Maya Eternal Information Formula, v.11",
+      "doi": "10.5281/zenodo.23174809",
+      "url": "https://doi.org/10.5281/zenodo.23174809",
+      "date": "2026-10-05",
+      "date_es": "5 oct 2026",
+      "role": "Current edition of The Formula, as listed on federicomaya.com/publications.html."
+    },
+    {
+      "short_title": "Maya Spectral Theory, v.3",
+      "doi": "10.5281/zenodo.23173831",
+      "url": "https://doi.org/10.5281/zenodo.23173831",
+      "date": "2026-10-05",
+      "date_es": "5 oct 2026",
+      "role": "Current edition of Maya Spectral Theory (Zenodo concept 10.5281/zenodo.22741267)."
+    },
+    {
+      "short_title": "Maya Theorems, v.6, with the amendment",
+      "doi": "10.5281/zenodo.23172977",
+      "url": "https://doi.org/10.5281/zenodo.23172977",
+      "date": "2026-10-05",
+      "date_es": "5 oct 2026",
+      "role": "Current edition of Maya Theorems, as listed on federicomaya.com/publications.html."
+    }
+  ],
+  "lean": {
+    "StieltjesIntermodCore": {
+      "declarations": 92,
+      "axioms": 0
+    },
+    "KreinDarbouxCore": "ningún teorema depende de axiomas / no theorem depends on axioms",
+    "note": "Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis."
+  },
+  "riemann_hypothesis": {
+    "status": "external premise [P]",
+    "proved": false,
+    "note": "The Riemann Hypothesis is not proved in this work; it remains an external premise [P]."
+  },
+  "wording": {
+    "fifth_influence": "quinta influencia / fifth influence",
+    "not": "force"
+  },
+  "patent": "The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is protected by a patent application filed with the USPTO.",
+  "this_repository": {
+    "github": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26",
+    "status": "superseded",
+    "historical_description": "FMET v.26 Dual-Lock manuscript (DOI 10.5281/zenodo.21711669, July 2026)",
+    "historical_doi": "10.5281/zenodo.21711669",
+    "replaced_by": "FMET v.46 (10.5281/zenodo.24792814)"
+  }
+}

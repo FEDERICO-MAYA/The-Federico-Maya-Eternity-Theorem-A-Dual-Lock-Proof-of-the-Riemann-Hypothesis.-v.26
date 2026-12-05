@@ -1,3 +1,11 @@
+> **Estado actual (4 dic 2026) / Current status (4 Dec 2026):** este repositorio conserva material histórico y **queda superado** por las ediciones vigentes. No lo tomes como el estado actual de la teoría, de los axiomas ni del programa de investigación.
+>
+> Current editions, DOIs and Lean status: [`CURRENT_STATUS.md`](CURRENT_STATUS.md) · machine-readable: [`latest.json`](latest.json) · website: https://federicomaya.com/publications.html
+>
+> The Riemann Hypothesis is not proved in this repository; it remains an external premise [P]. Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.
+>
+---
+
 # The Federico Maya Eternity Theorem: A Dual-Lock Proof of the Riemann Hypothesis
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21711669.svg)](https://doi.org/10.5281/zenodo.21711669)
