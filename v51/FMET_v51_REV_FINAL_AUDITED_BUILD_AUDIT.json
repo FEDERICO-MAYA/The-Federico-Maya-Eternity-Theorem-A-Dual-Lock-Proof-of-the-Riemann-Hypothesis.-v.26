@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-18T20:17:56Z",
+  "ledger_pre_seal_anchor": "FM-PUB-000001..FM-PUB-000822 (Head=edd9594b4362c2538c4006fc56929a3e284c7e3cb4579d992e0a4aea12de1afd)",
+  "cryo_audit_fixes_applied": [
+    "Added patent-pending IP notice (no application number, no USPTO, no provisional) to both manuscripts",
+    "Preserved Supplement acknowledgements verbatim; restored FMET v.50 acknowledgements in Main Manuscript",
+    "Sealed & cited Alg II non-compensable product C_k>=0.75 certificate (FM-PUB-000821..000822, F1=1.0000 across 1D-12D and 1D-6D/20k)",
+    "Fixed Sec. 4.1 uncorrected baseline beta label (beta=8 -> 4,251x, beta=12 -> 2,517x in Window A; beta=12 -> 404,462x / 200,405x in Win B/C)",
+    "Aligned slope ratio to 0.5027, invariant to 73.59 +/- 3.41, MG3b constructive soundness, and pre-F24 789-seal label in MG4e",
+    "Regenerated ZENODO_METADATA_FMET_v51.json and ZENODO_FMET_v51_FINAL_SHA256SUMS.txt on exact final artifacts"
+  ],
+  "all_passed": true,
+  "main_manuscript": {
+    "pdf_filename": "FMET_v51_Zenodo_Manuscript.pdf",
+    "engine": "lualatex",
+    "pages": 14,
+    "size_kib": 574.5,
+    "embedded_fonts": 49,
+    "type3_fonts": 0,
+    "warnings_count": 0,
+    "pdf_sha256": "1a52606e1fd190b96070d5fc549cc861dee8b651e2f114a8a317955b6801d54a",
+    "overleaf_zip_sha256": "877a40bd9b487b7ac5eabddf0479f3121c9f53adc651f6fb4dd911d69ddcdaf5",
+    "tex_sha256": "afcd380e77cf290a4c66f05030f0190c1c3d6a1efff5868f278b6cabb2b8e803"
+  },
+  "algorithms_supplement": {
+    "pdf_filename": "FMET_v51_Maya_Gemini_Algorithms_Supplement.pdf",
+    "engine": "lualatex",
+    "pages": 10,
+    "size_kib": 425.1,
+    "embedded_fonts": 34,
+    "type3_fonts": 0,
+    "warnings_count": 0,
+    "pdf_sha256": "3485985ac6e527f5ee868e2bc7112a9d6421e9417f873dce9598f4e380f38df3",
+    "overleaf_zip_sha256": "5f284e1f7f906536ae7d6bbe4c065e021765420a7fb23fe8c1a48f5b53fc1b71",
+    "tex_sha256": "95c5bcaaa549bc5c212c248f5c8370737bf4077f4ec9b689e1247c8bb6ea872b"
+  },
+  "updated_code_zip_sha256": "ca2ffe22923dbcb45c15928a79039bd9f010c09db5cceff7ea11a89807afb9d9"
+}
