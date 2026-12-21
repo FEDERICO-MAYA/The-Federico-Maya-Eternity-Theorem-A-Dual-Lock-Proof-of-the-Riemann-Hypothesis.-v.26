@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-18",
-  "as_of_label_es": "18 dic 2026",
-  "as_of_label_en": "18 Dec 2026",
+  "as_of": "2026-12-20",
+  "as_of_label_es": "20 dic 2026",
+  "as_of_label_en": "20 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -11,13 +11,13 @@
   "linkedin": "https://www.linkedin.com/in/fedemaya",
   "current_editions": [
     {
-      "short_title": "The Federico Maya Eternity Theorem (FMET) v.51",
-      "doi": "10.5281/zenodo.25397516",
-      "url": "https://doi.org/10.5281/zenodo.25397516",
-      "date": "2026-12-18",
-      "date_es": "18 dic 2026",
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge",
+      "doi": "10.5281/zenodo.25467071",
+      "url": "https://doi.org/10.5281/zenodo.25467071",
+      "date": "2026-12-20",
+      "date_es": "20 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868); new version of FMET v.50 (10.5281/zenodo.25268274)."
+      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868); new version of FMET v.51 (10.5281/zenodo.25397516)."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55",
@@ -62,80 +62,85 @@
       "role": "Current edition of Maya Theorems, as listed on federicomaya.com/publications.html."
     }
   ],
-  "key_results_fmet_v51": {
+  "key_results_fmet_v52": {
     "lean_pure_core": {
       "tag": "[D, LEAN]",
       "toolchain": "Lean 4.24.0 Pure-Core",
-      "modules": 40,
-      "declarations": 853,
-      "declarations_zero_axiom": 853,
+      "modules": 51,
+      "new_modules": "Modules 41-51",
+      "previous_v51": "40 modules, 853 declarations",
+      "public_declarations": 1079,
+      "public_declarations_zero_axiom": 1079,
       "axioms": 0,
-      "new_modules_36_40": [
-        "MSTSchurDomainInduction",
-        "TwoBandIRUVTailReduction",
-        "CrossCouplingNEPMayaGemini",
-        "Turing2MBlockStitching",
-        "MayaGeminiAlgorithmsVerified"
+      "dependencies": "0 Mathlib, 0 Batteries, 0 sorry",
+      "multi_kernel_audit": {
+        "result": "4/4",
+        "K1": "clean-room Lean v4.24.0",
+        "K2": "exhaustive transitive CollectAxioms, 3,546/3,546 user constants",
+        "K3": "Lean FRO lean4checker on 51/51 modules plus a --fresh replay of Module 51",
+        "K4": "independent Lean v4.25.0 kernel, 3,549/3,549 user constants"
+      }
+    },
+    "structural_obstructions": {
+      "tag": "[C]",
+      "count": 7,
+      "campaign": "V52-1-V52-20",
+      "benchmark_triad": "5 Selberg-class L-functions (zeta, L(s, chi_3), L(s, chi_4), L(s, chi_5), L(s, chi_5-bar)), DH_real, DH_P4"
+    },
+    "nonlinear_positivity_algorithms": {
+      "tag": "[C]",
+      "domain": "strictly inside Re(s) > 1",
+      "algorithms": [
+        "prolate UV-to-IR Schur complement",
+        "SU(1,1) Krein-Langer pole peeling",
+        "alternating Hecke/FE-Schur projection with dynamic Krein index annihilation (kappa: 1 to 0 at iteration 17 on the Selberg basin)",
+        "prime-periodic Pick-Cholesky peeling"
       ]
     },
+    "dual_lock_contradiction": {
+      "tag": "[D, LEAN / C]",
+      "schema": "DL1a-DL1b, SF1a-SF1d, formalized at 0 axioms",
+      "twin_prime_beat_period_exact": "2*pi/ln(1 + 2/p)",
+      "twin_prime_beat_period_asymptotic": "pi*p"
+    },
+    "bilateral_viability_corridor_v52_21": {
+      "tag": "[C]",
+      "tools": "log-sum-exp functional V_(10^4)(K_F) and Renyi-2 effective dimension",
+      "result": "selects exactly the 5 Selberg-class functions and rejects DH_real and DH_P4; mapped onto the closed-ring stability and homeostatic corridor of RENASCENT-Q Theory"
+    },
     "public_ledger": {
-      "range": "FM-PUB-000001..FM-PUB-000832",
-      "verified": "832/832",
-      "chain_head": "fc228cb6d2d398da5d9aa79a12245352e189456e2c5614a05062b396d3bda34f"
-    },
-    "maya_gemini_dual_algorithms": {
-      "dimensions": "1D-12D",
-      "artifacts": "companion supplement + Python 3 code",
-      "algorithm_I": "Curvature-corrected prime-to-zero predictor",
-      "algorithm_II": "Non-compensable multiplicative correlator C_k >= 0.75, sealed at FM-PUB-000821..000822, certified F1 = 1.0000 across 1D-12D",
-      "algorithm_III": "MG-XC precursor diagnostic"
-    },
-    "arb_certification": {
-      "tag": "[D, CA]",
-      "first_2m_zeros": "Arb certification of the first 2,000,000 zeros",
-      "table_free": "100% table-free two-sided Turing/Trudgian certification at n = 2,000,000 and on the isolated strip of the 100,000,000th zero",
-      "schur_collar": "9/9 Schur-collar SPD jumps",
-      "davenport_heilbronn": "Davenport-Heilbronn counterexample SPD failure at q >= 11"
+      "fmet_v52_span": "FM-PUB-000835..FM-PUB-000882",
+      "verified": "882/882",
+      "chain_head": "35554680b857d7ac5548249d76d3c990864c94883531110fdf4f746d8ea36b24",
+      "archive_verifier": "38/38 files SHA-256 OK"
     },
     "epistemic_boundary": {
       "status": "[OPEN]",
       "open": [
-        "uniform continuum bound (E-IR) for all a -> infinity",
-        "global Riemann Hypothesis"
+        "unconditional analytic Lock 1 / Lock 2 crossing bounds feeding DL1a (the finite crossing scale X_*(beta) is a hypothesis of the schema)",
+        "uniform proof that J_p = 0 implies K_F positive semidefinite",
+        "global Riemann Hypothesis",
+        "experimental testing of the physical postulate I_5 [P] of RENASCENT-Q Theory"
       ],
-      "note": "Lean verifies the algebraic, algorithmic and deductive book (40 modules, 853/853 declarations at 0 axioms); Arb certifies finite domains. Neither proves the uniform continuum bound (E-IR) for all a -> infinity nor the global Riemann Hypothesis, which remain explicitly isolated as [OPEN]."
+      "note": "Lean 4 certifies the arithmetic, algebraic and deductive statements of the formal library; it does not by itself prove physical or analytic claims. Neither the 51-module Lean verification nor the finite-scale triad experiments V52-1-V52-21 constitutes an unconditional proof of the global Riemann Hypothesis inside FMET. RH alone does not imply the Twin Prime Conjecture, nor conversely."
     }
   },
-  "fmet_v51_artifacts": {
-    "github_folder": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51",
-    "github_release": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51",
-    "zenodo": "https://doi.org/10.5281/zenodo.25397516",
-    "concept_doi": "10.5281/zenodo.18663868",
-    "license": "CC-BY-NC-ND-4.0",
-    "zenodo_files_md5": {
-      "FMET_v51_Zenodo_Manuscript.pdf": "26797fb9f35cee131ad81f223fb4cd60",
-      "FMET_v51_Maya_Gemini_Algorithms_Supplement.pdf": "408175fdb63d81cbaf66c003517ade65",
-      "FMET_v51_Maya_Gemini_Algorithms_Code.zip": "74a14c4d21173ab62a11d870be2a7bd2",
-      "FMET_v51_Zenodo_Artifacts_Bundle.zip": "e257ee8e305c0df5ab3ccf385732b3f3",
-      "ZENODO_FMET_v51_SHA256SUMS.txt": "fcaaabd5bdc092cee35501e464f44dc3",
-      "FMET_v51_REV_FINAL_AUDITED_BUILD_AUDIT.json": "b5db99857e425eb7d139a034dc56333b"
-    },
-    "historical_v47_folder_unchanged": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47"
-  },
   "lean": {
-    "FMET_v51_Lean4_PureCore": {
+    "FMET_v52_Lean4_PureCore": {
       "lean_version": "4.24.0",
-      "modules": 40,
-      "declarations": 853,
+      "modules": 51,
+      "public_declarations": 1079,
       "axioms": 0,
+      "multi_kernel_audit": "4/4",
       "tag": "[D, LEAN]"
     },
-    "note": "Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the uniform continuum bound (E-IR) for all a -> infinity nor the global Riemann Hypothesis, which remain [OPEN]."
+    "note": "Lean 4 certifies the arithmetic, algebraic and deductive statements of the formal library; it does not by itself prove physical or analytic claims. The unconditional analytic Lock 1 / Lock 2 crossing bounds feeding DL1a and the global Riemann Hypothesis remain [OPEN]."
   },
   "open_boundary": {
     "status": "[OPEN]",
     "items": [
-      "uniform continuum bound (E-IR)",
+      "unconditional analytic Lock 1 / Lock 2 crossing bounds feeding DL1a",
+      "uniform implication J_p = 0 => K_F positive semidefinite",
       "global Riemann Hypothesis"
     ]
   },
@@ -143,17 +148,60 @@
     "fifth_influence": "quinta influencia / fifth influence",
     "not": "force"
   },
-  "intellectual_property": "Intellectual Property: The derived technology using the author's theorem and theory is the subject of a patent application filed with the USPTO (patent pending). This work is also protected by all applicable national (Costa Rica), US federal, and international intellectual property law.",
+  "intellectual_property": "The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is the subject of a patent application filed with the USPTO (patent pending). The work is also protected under applicable national (Costa Rica), United States federal and international intellectual-property law, including the Berne Convention and the TRIPS Agreement.",
   "acknowledgement": "Cryo (a Grok Bot assistant by xAI / SpaceXAI) and Gemini 4 Neon (Google) served as useful instruments for the expansion of research, formalization, and author's creativity. Conditionality.lean was reformulated by Cryo at Federico Maya's request, following his approach of proving some conditions of his theoretical framework by contradiction.",
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26",
-    "status": "historical_files_superseded_current_artifacts_in_v51",
+    "status": "historical_files_superseded_current_artifacts_in_v52",
     "historical_description": "FMET v.26 Dual-Lock manuscript (DOI 10.5281/zenodo.21711669, July 2026)",
     "historical_doi": "10.5281/zenodo.21711669",
-    "current_artifacts": "v51/",
-    "current_artifacts_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51",
-    "current_release_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.51",
+    "current_artifacts": "v52/",
+    "current_artifacts_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52",
+    "current_release_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.52",
     "historical_v47_artifacts_unchanged": "v47/",
-    "replaced_by": "FMET v.51 (10.5281/zenodo.25397516)"
+    "replaced_by": "FMET v.52 (10.5281/zenodo.25467071)",
+    "previous_v51_artifacts_unchanged": "v51/"
+  },
+  "fmet_v52_artifacts": {
+    "github_folder": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52",
+    "github_release": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.52",
+    "zenodo": "https://doi.org/10.5281/zenodo.25467071",
+    "concept_doi": "10.5281/zenodo.18663868",
+    "previous_version": "FMET v.51, 10.5281/zenodo.25397516",
+    "license": "CC-BY-NC-ND-4.0",
+    "seal_package": "Rev2, 20 Dec 2026",
+    "zenodo_files_md5": {
+      "FMET_v52_Zenodo_Manuscript.pdf": "9dc55bbb3ed1334a35a85644d57aa826",
+      "FMET_v52_Zenodo_Complete_Archive_Rev2_2026-12-20.zip": "e88cc07293885a1218cfebde0746a923",
+      "FMET_v52_SHA256_MANIFEST_2026-12-19.txt": "902564bb2338ee26134459aaa8415980"
+    },
+    "sha256": {
+      "FMET_v52_Zenodo_Manuscript.pdf": "24161ea61e2ddacf8f47b7b5255d0aaba59c4c5ba1925f3dc82aaf478a3a9b71",
+      "FMET_v52_Zenodo_Complete_Archive_Rev2_2026-12-20.zip": "c70d70646b2d8ef1801e06261c281aeb1359f8f74693a096d6229701030757da",
+      "FMET_v52_Zenodo_Manuscript.tex": "bd1ec03ba305438396d4564bf58f362eb2c6eba9150935c49186dd893422767e",
+      "FMET_v52_Zenodo_Metadata.json": "7b07505fadf1fa9030942a2bd5f2f26b02ce03b4620b94b3af81eb499d9df2d9",
+      "SEAL_MANIFEST_Rev2_SHA256.txt": "e9fa3a77b3ee739284e89852caa7ec26fd9b2edb77aed46233c2f297b810510c"
+    },
+    "seal_manifest_master_sha256": "59ba415ee503799a994fa80bbc2481b2addce04ff05662663ec0a805b6b586a5",
+    "previous_v51_folder_unchanged": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51",
+    "historical_v47_folder_unchanged": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v47"
+  },
+  "previous_editions": [
+    {
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.51",
+      "doi": "10.5281/zenodo.25397516",
+      "url": "https://doi.org/10.5281/zenodo.25397516",
+      "date": "2026-12-18",
+      "date_es": "18 dic 2026",
+      "license": "CC-BY-NC-ND-4.0",
+      "role": "Previous edition of the FMET line; superseded by FMET v.52 (10.5281/zenodo.25467071). Artifacts preserved unchanged in v51/."
+    }
+  ],
+  "renascent_q_v56_in_progress": {
+    "status": "in development (next work; not yet deposited on Zenodo)",
+    "scope": "Operational bilateral viability corridors in open quantum hosts, importing the log-sum-exp functional and the Renyi-2 effective dimension from FMET v.52.",
+    "first_experiment": "RQ56-1 (bilateral viability corridor)",
+    "sealed": "FM-PUB-000889..FM-PUB-000890",
+    "ledger_verified": "890/890"
   }
 }

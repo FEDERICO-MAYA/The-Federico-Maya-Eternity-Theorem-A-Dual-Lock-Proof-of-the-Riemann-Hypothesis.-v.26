@@ -4,32 +4,43 @@ authors:
   - family-names: "Maya"
     given-names: "Federico"
     orcid: "https://orcid.org/0009-0002-3837-7543"
-title: "The Federico Maya Eternity Theorem (FMET) v.51"
-version: "v.51"
-doi: "10.5281/zenodo.25397516"
-date-released: 2026-12-18
+title: "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge"
+version: "52.0.0"
+doi: "10.5281/zenodo.25467071"
+date-released: 2026-12-20
 url: "https://federicomaya.com"
 repository-code: "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26"
 license: "CC-BY-NC-ND-4.0"
 abstract: >-
-  Current editions of the Federico Maya corpus as of 18 Dec 2026.
-  Official FMET v.51 deposit: https://doi.org/10.5281/zenodo.25397516
+  Current editions of the Federico Maya corpus as of 20 Dec 2026.
+  Official FMET v.52 deposit: https://doi.org/10.5281/zenodo.25467071
   (CC BY-NC-ND 4.0; concept DOI 10.5281/zenodo.18663868; new version of
-  FMET v.50, 10.5281/zenodo.25268274). GitHub artifacts: https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v51.
-  Lean 4.24.0 Pure-Core: 40 modules, 853/853 declarations at 0 axioms [D, LEAN].
-  Public ledger: 832/832 verified (FM-PUB-000001..FM-PUB-000832).
+  FMET v.51, 10.5281/zenodo.25397516). GitHub artifacts: https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52.
+  Lean 4.24.0 Pure-Core: 51 modules, 1,079/1,079 public declarations at 0 axioms,
+  4/4 multi-kernel audit [D, LEAN].
+  Public ledger: FMET v.52 span FM-PUB-000835..FM-PUB-000882, 882/882 verified.
   This file supersedes any earlier CITATION.cff in this repository.
-  Lean verifies the algebraic, algorithmic and deductive book; Arb certifies
-  finite domains. The uniform continuum bound (E-IR) and the global Riemann
-  Hypothesis remain explicitly isolated as [OPEN].
+  Lean 4 certifies the arithmetic, algebraic and deductive statements of the
+  formal library. Neither the 51-module Lean verification nor the finite-scale
+  triad experiments V52-1-V52-21 constitutes an unconditional proof of the
+  global Riemann Hypothesis; the unconditional analytic Lock 1 / Lock 2
+  crossing bounds feeding DL1a remain [OPEN].
 keywords:
   - RENASCENT-Q
   - Federico Maya Eternity Theorem
   - FMET
   - Maya Spectral Theory
   - Weil positivity
-  - Maya-Gemini algorithms
+  - Dual-Lock contradiction
+  - Multi-kernel verification
 references:
+  - type: generic
+    title: "The Federico Maya Eternity Theorem (FMET) v.51"
+    doi: "10.5281/zenodo.25397516"
+    date-released: 2026-12-18
+    authors:
+      - family-names: "Maya"
+        given-names: "Federico"
   - type: generic
     title: "RENASCENT-Q Theory v.55"
     doi: "10.5281/zenodo.25030747"

@@ -1,0 +1,14 @@
+# SEAL MANIFEST Rev2 — FMET v.52 Zenodo package (audit corrections applied)
+# Author: Federico Maya (ORCID: 0009-0002-3837-7543) · San Jose, Costa Rica
+# Date: December 20, 2026 (America/Costa_Rica)
+# Drive folder: FMET_v52_Zenodo_FINAL_Sealed_Rev2_2026-12-20 (ID 1SyUqoFK2h6zhN_bwUKgFiVxfpjriBcSm, My Drive root)
+# Scientific ledger anchor: FM-PUB-000882 (882/882 OK), chain head 35554680b857d7ac5548249d76d3c990864c94883531110fdf4f746d8ea36b24
+# Archive verifier: 38/38 files SHA-256 OK; 18/18 ledger seals FM-PUB-000865..000882 OK
+# Format: SHA256  bytes  filename  DriveID
+#
+24161ea61e2ddacf8f47b7b5255d0aaba59c4c5ba1925f3dc82aaf478a3a9b71  524422  FMET_v52_Zenodo_Manuscript.pdf  DriveID:1BheBM-V4U3bCjlpxPt5I7L-nE5owbgui
+bd1ec03ba305438396d4564bf58f362eb2c6eba9150935c49186dd893422767e  54709  FMET_v52_Zenodo_Manuscript.tex  DriveID:1U5TLKy8Q4ANUmXgJTidmNalyTvMyF7Gb
+c70d70646b2d8ef1801e06261c281aeb1359f8f74693a096d6229701030757da  1916800  FMET_v52_Zenodo_Complete_Archive_Rev2_2026-12-20.zip  DriveID:1GzqbbEqZB3WIHOpVxBnYKrwMer999PPE
+7b07505fadf1fa9030942a2bd5f2f26b02ce03b4620b94b3af81eb499d9df2d9  8188  FMET_v52_Zenodo_Metadata.json  DriveID:1rAPcN2XLGWY2BDhBczPLGFYvK6GoR4yE
+#
+# Master SHA-256 (SHA-256 of the 4 file lines above, each terminated by LF) = 59ba415ee503799a994fa80bbc2481b2addce04ff05662663ec0a805b6b586a5

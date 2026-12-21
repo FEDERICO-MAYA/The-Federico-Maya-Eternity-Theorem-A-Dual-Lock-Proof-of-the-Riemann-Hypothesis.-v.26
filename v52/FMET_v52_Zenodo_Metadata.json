@@ -1,0 +1,105 @@
+{
+  "title": "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge: Seven Structural Obstructions, Dual-Lock Finite-to-Infinite Contradiction, Nonlinear Positivity Algorithms, 51 Zero-Axiom Lean 4 Modules (4/4 Multi-Kernel Audited), and Unification with RENASCENT-Q Theory",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-20",
+  "version": "52.0.0",
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Maya, Federico",
+      "affiliation": "Independent Researcher, San Jose, Costa Rica",
+      "orcid": "0009-0002-3837-7543"
+    }
+  ],
+  "description": "<p>The Federico Maya Eternity Theorem (FMET) v.52, <em>The Infinite–Eternity Bridge</em>, is the technical continuation of FMET v.51 (doi:10.5281/zenodo.25397516; Concept DOI 10.5281/zenodo.18663868) and is synchronized with RENASCENT-Q Theory v.55 (doi:10.5281/zenodo.25030747) and RENASCENT-Q Theory v.55 Extension (doi:10.5281/zenodo.25111207). It continues the FMET arithmetic-positivity program on the Riemann Hypothesis (RH) from the single continuum obligation (E-IR) isolated in FMET v.51, and builds a structural bridge to the open-quantum-system architecture of RENASCENT-Q Theory. The work uses a strict eight-tag epistemic separation ([D, LEAN], [D, CA], [D], [E], [A], [C], [P], [OPEN]).</p>\n<p><strong>Main contributions.</strong> (1) Seven structural obstructions to linear Weil positivity, isolated across the computational campaign V52-1–V52-20 on a controlled 7-function benchmark triad: five Selberg-class L-functions (zeta, L(s, chi_3), L(s, chi_4), L(s, chi_5), L(s, chi_5-bar)), the real Davenport–Heilbronn counterexample DH_real, and the rank-1 Euler-only surrogate DH_P4. These obstructions show why global Weil positivity cannot be closed by linear triangle floors, one-step Cauchy–Schwarz, fixed even moments, or monotone prime-by-prime accumulation [C]. (2) Lean 4.24.0 Pure-Core formalization (0 Mathlib, 0 Batteries, 0 sorry): 11 new unified modules (Modules 41–51) extend the FMET v.51 trunk of 40 modules and 853 declarations to 51 modules and 1,079/1,079 public declarations at strictly 0 axioms (0 propext, 0 Classical.choice, 0 Quot.sound), audited in 4/4 independent verification passes (K1 clean-room Lean v4.24.0; K2 exhaustive transitive CollectAxioms, 3,546/3,546 user constants; K3 Lean FRO lean4checker on 51/51 modules plus a --fresh replay of Module 51; K4 independent Lean v4.25.0 kernel, 3,549/3,549 user constants) [D, LEAN]. (3) Recursive nonlinear positivity algorithms evaluated strictly inside Re(s) &gt; 1: the prolate UV-to-IR Schur complement, SU(1,1) Krein–Langer pole peeling, alternating projection with dynamic Krein annihilation (kappa: 1 to 0 at iteration 17), and prime-periodic Pick–Cholesky peeling [C]. (4) The Dual-Lock finite-to-infinite contradiction schema (DL1a–DL1b, SF1a–SF1d) formalized at 0 axioms, with MST quantifier inversion and a twin-prime interdimensional beat analysis on the Bohr torus, and a structural correspondence [C] with the November–December 2026 Lean formalizations of RH/ERH. (5) V52-21, the Dual-Lock Bilateral Viability Corridor, using the smooth log-sum-exp functional V_(10^4)(K_F) and the Rényi-2 effective dimension: it selects exactly the 5 Selberg functions and rejects DH_real and DH_P4, and maps onto the closed-ring stability and homeostatic corridor of RENASCENT-Q Theory [C].</p>\n<p><strong>Binding epistemic boundary.</strong> Lean 4 certifies the arithmetic and algebra of the formal statements; it does not by itself prove physical or analytic claims. Neither the 51-module Lean verification nor the finite-scale triad experiments V52-1–V52-21 constitutes an unconditional proof of the global Riemann Hypothesis inside FMET. Constructing unconditional analytic Lock 1 / Lock 2 crossing bounds feeding DL1a (the explicit finite crossing scale X_*(beta) is a hypothesis of the schema), or proving that J_p = 0 implies K_F positive semidefinite uniformly, remains [OPEN], as does experimental testing of the physical postulate I_5 [P] of RENASCENT-Q. RH alone does not imply the Twin Prime Conjecture, nor conversely.</p>\n<p><strong>Ledger.</strong> FMET v.52 spans the append-only public ledger seals FM-PUB-000835..FM-PUB-000882 (the final FMET v.51 release seals run through FM-PUB-000832). The scientific anchor is FM-PUB-000882, 882/882 verified prior to deposit sealing, chain head 35554680b857d7ac5548249d76d3c990864c94883531110fdf4f746d8ea36b24. The archive includes a standalone SHA-256 verifier.</p>\n<p><strong>Intellectual property.</strong> The derived technology that uses the Federico Maya Eternity Theorem and RENASCENT-Q Theory is the subject of a patent application filed with the USPTO (patent pending). The work is also protected under applicable national (Costa Rica), United States federal and international intellectual-property law, including the Berne Convention and the TRIPS Agreement.</p>\n<p><strong>Acknowledgements.</strong> Cryo (a Grok Bot assistant by xAI / SpaceXAI) and Gemini 4 Neon (Google) served as useful instruments for the expansion of research, formalization, and author's creativity. The Lean module Conditionality.lean was reformulated by Cryo at Federico Maya's request, following his approach of proving some conditions of his theoretical framework by contradiction.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25397516",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25268274",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25259123",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.18663868",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25030747",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25111207",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24961115",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Riemann Hypothesis",
+    "Lean 4",
+    "Zero-Axiom Formalization",
+    "Multi-Kernel Verification",
+    "Dual-Lock Contradiction",
+    "Stepanov-Frobenius",
+    "SU(1,1) Krein-Langer",
+    "Pick-Cholesky",
+    "Twin Primes",
+    "RENASCENT-Q Theory",
+    "FMET"
+  ],
+  "ledger_anchor": {
+    "fmet_v52_range": "FM-PUB-000835..FM-PUB-000882",
+    "last_sealed_id": "FM-PUB-000882",
+    "seals_verified": "882/882",
+    "chain_head_sha256": "35554680b857d7ac5548249d76d3c990864c94883531110fdf4f746d8ea36b24"
+  },
+  "lean4_formal_verification": {
+    "toolchain": "Lean 4.24.0 Pure-Core (0 Mathlib, 0 Batteries, 0 sorry)",
+    "modules": 51,
+    "public_declarations_total": 1079,
+    "public_declarations_zero_axiom": 1079,
+    "std_axioms": 0,
+    "multi_kernel_audit": "4/4 PASSED",
+    "tarball_sha256": "26c27b588f5c1e92bbf96c13d3fb799608e25936b7dea78d9d20dc436d53d96c"
+  },
+  "revision": "Rev2 — audit corrections applied (December 20, 2026)",
+  "zenodo_upload_files_sha256": {
+    "FMET_v52_Zenodo_Manuscript.pdf": "24161ea61e2ddacf8f47b7b5255d0aaba59c4c5ba1925f3dc82aaf478a3a9b71",
+    "FMET_v52_Zenodo_Manuscript.tex": "bd1ec03ba305438396d4564bf58f362eb2c6eba9150935c49186dd893422767e",
+    "FMET_v52_Zenodo_Complete_Archive_Rev2_2026-12-20.zip": "c70d70646b2d8ef1801e06261c281aeb1359f8f74693a096d6229701030757da"
+  },
+  "pdf_audit": {
+    "pdf_filename": "FMET_v52_Zenodo_Manuscript.pdf",
+    "engine": "lualatex",
+    "pages": 14,
+    "size_bytes": 524422,
+    "size_kib": 512.1,
+    "embedded_fonts_count": 37,
+    "type3_fonts_count": 0,
+    "strict_zero_type3_ok": true,
+    "errors_count": 0,
+    "font_warnings_count": 0,
+    "overfull_hbox_count": 0,
+    "underfull_hbox_count": 3,
+    "notes": "3 underfull hbox (loose lines, cosmetic); 0 errors; 0 overfull boxes; 0 font warnings.",
+    "sha256": "24161ea61e2ddacf8f47b7b5255d0aaba59c4c5ba1925f3dc82aaf478a3a9b71"
+  }
+}
