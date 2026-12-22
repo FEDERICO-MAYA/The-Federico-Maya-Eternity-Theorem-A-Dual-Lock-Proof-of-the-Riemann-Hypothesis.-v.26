@@ -1,8 +1,8 @@
 {
   "schema": "federico-maya-current-publications/v1",
-  "as_of": "2026-12-20",
-  "as_of_label_es": "20 dic 2026",
-  "as_of_label_en": "20 Dec 2026",
+  "as_of": "2026-12-22",
+  "as_of_label_es": "22 dic 2026",
+  "as_of_label_en": "22 Dec 2026",
   "author": "Federico Maya, Autor - creador de la teoría RENASCENT-Q y del Federico Maya Eternity Theorem (FMET)",
   "name": "Federico Maya",
   "orcid": "0009-0002-3837-7543",
@@ -11,22 +11,31 @@
   "linkedin": "https://www.linkedin.com/in/fedemaya",
   "current_editions": [
     {
-      "short_title": "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge",
-      "doi": "10.5281/zenodo.25467071",
-      "url": "https://doi.org/10.5281/zenodo.25467071",
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.54",
+      "doi": "10.5281/zenodo.25543495",
+      "url": "https://doi.org/10.5281/zenodo.25543495",
+      "date": "2026-12-22",
+      "date_es": "22 dic 2026",
+      "license": "CC-BY-NC-ND-4.0",
+      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868); new version of FMET v.53 (10.5281/zenodo.25508482). 53 Lean 4.24.0 modules, 1,122/1,122 public declarations at 0 axioms, 4/4 multi-kernel audit."
+    },
+    {
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.53",
+      "doi": "10.5281/zenodo.25508482",
+      "url": "https://doi.org/10.5281/zenodo.25508482",
+      "date": "2026-12-21",
+      "date_es": "21 dic 2026",
+      "license": "CC-BY-NC-ND-4.0",
+      "role": "Previous edition of the FMET line; new version of FMET v.52 (10.5281/zenodo.25467071). 52 Lean 4.24.0 modules, 1,100/1,100 public declarations at 0 axioms."
+    },
+    {
+      "short_title": "RENASCENT-Q Theory v.56",
+      "doi": "10.5281/zenodo.25472053",
+      "url": "https://doi.org/10.5281/zenodo.25472053",
       "date": "2026-12-20",
       "date_es": "20 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the FMET line (Zenodo concept 10.5281/zenodo.18663868); new version of FMET v.51 (10.5281/zenodo.25397516)."
-    },
-    {
-      "short_title": "RENASCENT-Q Theory v.55",
-      "doi": "10.5281/zenodo.25030747",
-      "url": "https://doi.org/10.5281/zenodo.25030747",
-      "date": "2026-12-09",
-      "date_es": "9 dic 2026",
-      "license": "CC-BY-NC-ND-4.0",
-      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551)."
+      "role": "Current edition of the RENASCENT-Q line (Zenodo concept 10.5281/zenodo.20722551); new version of RENASCENT-Q Theory v.55 (10.5281/zenodo.25030747). 12 Lean 4.24.0 modules, 264/264 public theorems at 0 axioms."
     },
     {
       "short_title": "RENASCENT-Q Theory v.55 Extension",
@@ -35,7 +44,7 @@
       "date": "2026-12-11",
       "date_es": "11 dic 2026",
       "license": "CC-BY-NC-ND-4.0",
-      "role": "Extension of RENASCENT-Q Theory v.55 (Zenodo concept 10.5281/zenodo.20722551)."
+      "role": "Extension of RENASCENT-Q Theory v.55 (Zenodo concept 10.5281/zenodo.20722551); previous to RENASCENT-Q Theory v.56."
     },
     {
       "short_title": "The Federico Maya Eternal Information Formula, v.11",
@@ -126,15 +135,22 @@
     }
   },
   "lean": {
-    "FMET_v52_Lean4_PureCore": {
+    "FMET_v54_Lean4_PureCore": {
       "lean_version": "4.24.0",
-      "modules": 51,
-      "public_declarations": 1079,
+      "modules": 53,
+      "public_declarations": 1122,
       "axioms": 0,
       "multi_kernel_audit": "4/4",
       "tag": "[D, LEAN]"
     },
-    "note": "Lean 4 certifies the arithmetic, algebraic and deductive statements of the formal library; it does not by itself prove physical or analytic claims. The unconditional analytic Lock 1 / Lock 2 crossing bounds feeding DL1a and the global Riemann Hypothesis remain [OPEN]."
+    "RENASCENT_Q_v56_Lean4_PureCore": {
+      "lean_version": "4.24.0",
+      "modules": 12,
+      "public_theorems": 264,
+      "axioms": 0,
+      "tag": "[D, LEAN]"
+    },
+    "note": "Lean verifies the algebraic, algorithmic and deductive book; Arb certifies finite domains. Lean does not prove the unconditional analytic crossing bounds feeding DL1a nor the global Riemann Hypothesis, which remain [OPEN]."
   },
   "open_boundary": {
     "status": "[OPEN]",
@@ -152,15 +168,16 @@
   "acknowledgement": "Cryo (a Grok Bot assistant by xAI / SpaceXAI) and Gemini 4 Neon (Google) served as useful instruments for the expansion of research, formalization, and author's creativity. Conditionality.lean was reformulated by Cryo at Federico Maya's request, following his approach of proving some conditions of his theoretical framework by contradiction.",
   "this_repository": {
     "github": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26",
-    "status": "historical_files_superseded_current_artifacts_in_v52",
+    "status": "historical_files_superseded_current_edition_FMET_v54_on_zenodo_earlier_artifacts_in_v52",
     "historical_description": "FMET v.26 Dual-Lock manuscript (DOI 10.5281/zenodo.21711669, July 2026)",
     "historical_doi": "10.5281/zenodo.21711669",
     "current_artifacts": "v52/",
     "current_artifacts_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52",
     "current_release_url": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/releases/tag/v.52",
     "historical_v47_artifacts_unchanged": "v47/",
-    "replaced_by": "FMET v.52 (10.5281/zenodo.25467071)",
-    "previous_v51_artifacts_unchanged": "v51/"
+    "replaced_by": "FMET v.54 (10.5281/zenodo.25543495)",
+    "previous_v51_artifacts_unchanged": "v51/",
+    "previous_v52_artifacts_unchanged": "v52/"
   },
   "fmet_v52_artifacts": {
     "github_folder": "https://github.com/FEDERICO-MAYA/The-Federico-Maya-Eternity-Theorem-A-Dual-Lock-Proof-of-the-Riemann-Hypothesis.-v.26/tree/main/v52",
@@ -188,20 +205,59 @@
   },
   "previous_editions": [
     {
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.52 — The Infinite-Eternity Bridge",
+      "doi": "10.5281/zenodo.25467071",
+      "date": "2026-12-20"
+    },
+    {
       "short_title": "The Federico Maya Eternity Theorem (FMET) v.51",
       "doi": "10.5281/zenodo.25397516",
-      "url": "https://doi.org/10.5281/zenodo.25397516",
-      "date": "2026-12-18",
-      "date_es": "18 dic 2026",
-      "license": "CC-BY-NC-ND-4.0",
-      "role": "Previous edition of the FMET line; superseded by FMET v.52 (10.5281/zenodo.25467071). Artifacts preserved unchanged in v51/."
+      "date": "2026-12-18"
+    },
+    {
+      "short_title": "RENASCENT-Q Theory v.55",
+      "doi": "10.5281/zenodo.25030747",
+      "date": "2026-12-09"
+    },
+    {
+      "short_title": "The Federico Maya Eternity Theorem (FMET) v.52 artifacts in this repository",
+      "folder": "v52/"
     }
   ],
-  "renascent_q_v56_in_progress": {
-    "status": "in development (next work; not yet deposited on Zenodo)",
-    "scope": "Operational bilateral viability corridors in open quantum hosts, importing the log-sum-exp functional and the Renyi-2 effective dimension from FMET v.52.",
-    "first_experiment": "RQ56-1 (bilateral viability corridor)",
-    "sealed": "FM-PUB-000889..FM-PUB-000890",
-    "ledger_verified": "890/890"
+  "key_results_fmet_v54": {
+    "lean_pure_core": {
+      "tag": "[D, LEAN]",
+      "toolchain": "Lean 4.24.0 Pure-Core",
+      "modules": 53,
+      "public_declarations": 1122,
+      "axioms": 0,
+      "multi_kernel_audit": "4/4",
+      "module_53": "SelfAdjointWeilGramDarbouxCore.lean (+22 public theorems, V54_01..V54_22)"
+    },
+    "campaigns": "V54-1..V54-5",
+    "public_ledger": "FM-PUB-000915..FM-PUB-000943; 943/943 verified"
+  },
+  "zenodo_metrics": {
+    "as_of": "2026-12-22",
+    "views": 7781,
+    "downloads": 4201,
+    "method": "accumulated per line of work; successive versions of the same line counted once"
+  },
+  "renascent_q_v56": {
+    "status": "published",
+    "doi": "10.5281/zenodo.25472053",
+    "date": "2026-12-20",
+    "lean": "12 modules, 264/264 public theorems at 0 axioms"
+  },
+  "fmet_v53": {
+    "doi": "10.5281/zenodo.25508482",
+    "date": "2026-12-21",
+    "lean": "52 modules, 1,100/1,100 public declarations at 0 axioms"
+  },
+  "fmet_v54": {
+    "doi": "10.5281/zenodo.25543495",
+    "date": "2026-12-22",
+    "lean": "53 modules, 1,122/1,122 public declarations at 0 axioms, 4/4 multi-kernel audit",
+    "public_ledger": "FM-PUB-000915..FM-PUB-000943; 943/943 verified"
   }
 }
